@@ -1,0 +1,1806 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet"><title>Benchmark de telas de PDV — RP Info</title><style>
+body{font-family:Raleway,'Helvetica Neue',Arial,sans-serif;color:#19242F;background:#F4F6FA;margin:0}
+.top{background:#20295B;color:#fff;padding:14px 32px;display:flex;align-items:center;gap:16px;position:sticky;top:0;z-index:5}
+.top img{height:36px;background:#fff;border-radius:8px;padding:4px 8px}.top a{color:#fff;margin-left:auto;font-weight:700}
+main{max-width:1100px;margin:32px auto;background:#fff;padding:40px 56px;border-radius:16px;box-shadow:0 2px 16px rgba(0,0,0,.06);line-height:1.6}
+h1,h2,h3,h4{color:#20295B;line-height:1.25}h2{border-bottom:2px solid #D2DBF0;padding-bottom:6px;margin-top:2.2em}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0;display:block;overflow-x:auto}
+th,td{border:1px solid #D2DBF0;padding:6px 10px;vertical-align:top;text-align:left}th{background:#EEF2FA}
+code{background:#EEF2FA;padding:1px 5px;border-radius:4px;font-size:.92em}pre{background:#EEF2FA;padding:14px;border-radius:8px;overflow-x:auto;line-height:1.2}
+pre code{padding:0;background:none}a{color:#2B5BB8}blockquote{border-left:4px solid #29ABE2;margin:0;padding:4px 16px;background:#F4F8FD}
+</style></head><body><div class="top"><img src="../rp-logo.png" alt="RP Info"><strong>Benchmark de telas de PDV</strong><a href="../mockups/">Ver mockups →</a></div><main><h1 id="checkout-brasileiro-ainda-espera-seu-redesign">Checkout brasileiro ainda espera seu redesign</h1>
+<p>Entre os fornecedores brasileiros de frente de caixa, só um tem tela de operadora com linguagem visual atual e evidência nítida: o <strong>VR PDV Pro</strong>, de 2024–2025, com cards neutros, um único acento de cor e subtotal grande. Os demais se dividem em duas gerações mais antigas. Uma é o legado colorido e orientado a teclado (Consinco/WinThor, Zanthus 2016, PDVSysmo 2013, GDOOR). A outra é o "Windows limpo" com teclas F visíveis (SysPDV, Hiper, CISSFront). O toque de verdade só aparece em Linx Empório, Arius e Telecon Torus. No self-checkout (SCO) o retrato é outro: os varejistas brasileiros usam a tela como <strong>mídia da própria marca</strong> e deixam instruções e regras em adesivos e testeiras. As referências globais (Lidl/Diebold Nixdorf, Tesco/NCR) fazem o contrário: a tela mantém "Ajuda" sempre visível, uma barra fixa de ações, busca de hortifrúti por foto e um único bloco de total com o botão "Pagar". Para a RP Info, a lacuna é concreta. Nenhum concorrente brasileiro vende "tela com a marca do varejista" como argumento, nenhum SCO brasileiro visto mostra ajuda persistente ou acessibilidade na tela, e o QR Pix na tela da operadora só foi visto no Consinco, embora o RPDV já o ofereça. A proposta deste relatório é um sistema de telas com <strong>núcleo travado</strong> (cores de status, números, fluxos fiscais e de pagamento, posição do selo RP) e uma <strong>vitrine do varejista</strong> (logo, uma cor de destaque com checagem automática de contraste e mídia de atração). O selo RP fica fixo no canto inferior direito de uma barra de sistema azul-marinho, em todas as telas. Uma ressalva vale para tudo o que segue: as imagens são frames de vídeo de 480×360 ou peças de marketing, muitas com anos de defasagem, e <strong>não existe nenhuma imagem pública da tela de operação do RPDV</strong>.</p>
+<h2 id="a-evidencia-visual-e-rala-datada-e-desigual">A evidência visual é rala, datada e desigual</h2>
+<p>O benchmark só tem a força das imagens em que se apoia. Elas são poucas. Nenhum fornecedor brasileiro publica descrição textual do layout da tela de venda: os manuais descrevem teclas e funções, não aparência. Por isso, a base visual veio de miniaturas e dos três quadros automáticos que o YouTube gera por vídeo (cerca de 25%, 50% e 75% da duração, em 480×360), de mockups oficiais e de PDFs de documentação. Sem <code>yt-dlp</code> e com o player do YouTube pedindo login, não houve como extrair quadros arbitrários. Muitas telas de Pix, CPF, hortifrúti e intervenção simplesmente não caíram nesses quadros. As notas de 1 a 5 usadas abaixo são estimativas feitas sobre screenshots, não medições em loja. As cores em hex foram amostradas em JPEG comprimido e têm margem de cerca de ±10%.</p>
+<p>Para tornar isso explícito, cada fornecedor nas tabelas recebe uma <strong>classe de evidência</strong>. <strong>A</strong> é imagem oficial nítida (mockup ou documentação em alta resolução). <strong>B</strong> é frame de vídeo real legível em baixa resolução. <strong>C</strong> é imagem parcialmente legível, render ou mockup dentro de vídeo. <strong>D</strong> significa que não houve tela de checkout visível, só texto ou documentação. A data indicada é a de publicação da imagem, não necessariamente a da versão vigente em dezembro de 2026. As maiores defasagens são Zanthus (2016), PDVSysmo (2013), SysPDV (2020) e Arius (2022).</p>
+<p>A cobertura também tem um viés estrutural. TOTVS passou a concentrar Consinco, WinThor, RMS, TOTVS PDV e, desde a compra da Linx da StoneCo por R$ 3,05 bilhões anunciada em julho de 2025, também Linx Empório e Hiper (<a href="https://www.nasdaq.com/press-release/stoneco-announces-divestment-software-assets-2025-07-22">Nasdaq/StoneCo</a>; <a href="https://investnews.com.br/negocios/stone-conclui-venda-da-linx-apos-aprovacao-do-cade/">InvestNews</a>). Na prática, um único grupo detém meia dúzia de frentes de caixa com visuais diferentes, e não há anúncio público de unificação. A Bluesoft não tem PDV próprio e integra PDVs de terceiros (<a href="https://bluesoft.com.br/faq/">Bluesoft FAQ</a>), por isso fica fora do benchmark de tela.</p>
+<h2 id="operadora-tres-geracoes-visuais-convivem-no-caixa-brasileiro">Operadora: três gerações visuais convivem no caixa brasileiro</h2>
+<p>A amostra brasileira mostra um mercado em transição lenta. O padrão dominante continua sendo <strong>tema claro, item corrente em destaque no topo, subtotal ou total grande embaixo à direita, uma barra de status com PDV, operador e data, e operação por teclado com atalhos escritos na tela</strong>. A exceção mais visível é o GDOOR, com fundo teal escuro e ilustrado (<a href="https://www.youtube.com/watch?v=PDQ4C7UpPlw">YouTube</a>). A tela mais moderna é a do <strong>VR PDV Pro</strong>, cujo mockup oficial de março de 2025 foi confirmado como produto real num monitor de feira em junho de 2024 (<a href="https://www.vrsoft.com.br/vr-pdv">vrsoft.com.br</a>; <a href="https://www.youtube.com/watch?v=V4VyrtVp3Kw">YouTube</a>). A mais legível à distância é a tela de pagamento <strong>Consinco/WinThor</strong>, com rótulos pretos e numerais gigantes coloridos (<a href="https://www.youtube.com/watch?v=g32B5LkFFX8">YouTube</a>; <a href="https://www.youtube.com/watch?v=izV_mvUi1tk">YouTube</a>).</p>
+<h3 id="quadro-comparativo-fornecedores-brasileiros-operadora">Quadro comparativo: fornecedores brasileiros (operadora)</h3>
+<p>Notas de 1 a 5: Mod. = modernidade, Leg. = legibilidade à distância, Hier. = hierarquia, Toque = adequação ao toque.</p>
+<table>
+<thead>
+<tr>
+<th>Fornecedor (tela vista)</th>
+<th>Evidência: data · classe</th>
+<th>Plataforma</th>
+<th>Teclado / toque</th>
+<th>Tema e paleta (aprox.)</th>
+<th>Mod.</th>
+<th>Leg.</th>
+<th>Hier.</th>
+<th>Toque</th>
+<th>Slot de marca do varejista</th>
+<th>Marca do fornecedor na tela</th>
+<th>Pix na tela da operadora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>VR PDV Pro</strong> (<a href="https://www.vrsoft.com.br/vr-pdv">site</a>, <a href="https://www.youtube.com/watch?v=V4VyrtVp3Kw">vídeo</a>)</td>
+<td>mockup 03/2025 + feira 06/2024 · <strong>A</strong></td>
+<td>Java desktop; modo <code>-touchscreen</code> no legado (<a href="https://docs.vrsoft.com.br/vrmaster/manual-do-sistema/legado/manual-do-sistema-vr-pdv/ferramentas/pdv-touch.md">VR Docs</a>)</td>
+<td>Teclado-first (letra + código: I/26, D/29, S/24) (<a href="https://docs.vrsoft.com.br/vrsuper/outros/vrpdvpro/manual-de-funcoes">VR Docs</a>)</td>
+<td>Claro #F1F3F4, acentos verde #4E9C7C e laranja #FFB221; cards arredondados</td>
+<td>4–5</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>Não visto</td>
+<td>Proeminente: círculo laranja no painel esquerdo e logo no rodapé</td>
+<td>Não vista; Pix via TEF (F2) ou POS (F3)</td>
+</tr>
+<tr>
+<td><strong>Linx Empório / PDV Fácil</strong> (<a href="https://www.youtube.com/watch?v=b5xa6oxsKJU">vídeo</a>)</td>
+<td>vídeo 10/2024 · <strong>B</strong></td>
+<td>Windows 10 + PostgreSQL; 1366×768 recomendado (<a href="https://share.linx.com.br/pages/viewpage.action?pageId=417836402">Linx Share</a>)</td>
+<td>Híbrido; teclado virtual, grade de botões e tiles com foto</td>
+<td>Claro; sidebar roxa #691E95, botões verdes #7FB25F</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td>5</td>
+<td>Não visto</td>
+<td>Logo Linx grande no "Caixa Livre"</td>
+<td>Não vista</td>
+</tr>
+<tr>
+<td><strong>Telecon Torus PDV</strong> (<a href="https://www.youtube.com/watch?v=nzmCjtd7MZ4">vídeo</a>)</td>
+<td>render 06/2026 · <strong>C</strong></td>
+<td>Linux; mesmo hardware para SCO (<a href="https://www.exposupermercados.com.br/post/torus-pdv-a-nova-geracao-frente-de-caixa-para-supermercados-apresentada-pela-telecon-software-gestao">Expo Supermercados</a>)</td>
+<td>Touch-first</td>
+<td>Faixas pretas, área branca, botões pretos com ícones laranja</td>
+<td>3–4</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>Não visto</td>
+<td>Logo TORUSPDV laranja</td>
+<td>Tile "PIX" com o losango Pix</td>
+</tr>
+<tr>
+<td><strong>SysPDV</strong> (<a href="https://www.youtube.com/watch?v=DW21ytrGgZE">vídeo</a>, <a href="https://www.youtube.com/watch?v=IB92ti161Uw">vídeo</a>)</td>
+<td>vídeos de revenda 01–03/2020 · <strong>B</strong> (defasada)</td>
+<td>Windows ou Linux, banco local (<a href="https://casamagalhaes.com.br/solucao/sistema-lojas-mercadinhos-supermercados/">Casa Magalhães</a>)</td>
+<td>Teclado; códigos "105/", "115/" (<a href="https://rksolutions.movidesk.com/kb/pt-br/article/189172/syspdv-manual-pdv-frente-de-loja">RK Solutions</a>)</td>
+<td>Claro; cabeçalho navy #20296C, que fica vermelho #950101 no cancelamento</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td><strong>Sim: coluna de banner (~25% da largura)</strong></td>
+<td>Logo SysPDV no cabeçalho</td>
+<td>Não citado no manual de 2021</td>
+</tr>
+<tr>
+<td><strong>Hiper Caixa</strong> (<a href="https://www.youtube.com/watch?v=9acNmlm10ug">vídeo</a>)</td>
+<td>vídeo 02/2026 · <strong>B</strong></td>
+<td>Janela Windows com menu e toolbar</td>
+<td>Teclado; todos os botões rotulados "(F2)", "(Ctrl+F6)"</td>
+<td>Claro; faixa verde #2EE28D com o item corrente</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+<td>Não</td>
+<td>Logo Hiper Caixa no centro da coluna</td>
+<td>Não vista (aceita Pix, <a href="https://www.hiper.com.br">Hiper</a>)</td>
+</tr>
+<tr>
+<td><strong>GDOOR</strong> (<a href="https://www.youtube.com/watch?v=PDQ4C7UpPlw">vídeo</a>)</td>
+<td>vídeo de revenda 01/2023 · <strong>B</strong></td>
+<td>Windows (tela cheia ou janela)</td>
+<td>Teclado ("Iniciar Venda (F2)")</td>
+<td><strong>Escuro</strong>: teal #016C90 com ilustrações; estado em texto branco gigante</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+<td>Não</td>
+<td>Logo gdoor no centro quando ocioso</td>
+<td>"Pagamento Instantâneo" na lista de formas</td>
+</tr>
+<tr>
+<td><strong>CISSFront</strong> (<a href="https://www.youtube.com/watch?v=ji3NPLea3Co">vídeo</a>, <a href="https://www.youtube.com/watch?v=Qezb16co8n8">vídeo</a>)</td>
+<td>vídeos 06/2022, 01/2026 e 11/2026 · <strong>B</strong></td>
+<td>CISSBox com Linux; LivePDV Touch com duas telas (<a href="https://ciss.com.br/cissbox">CISSBox</a>)</td>
+<td>Teclado (touch no LivePDV)</td>
+<td>Claro; <strong>bobina amarela #FEFFC6 com fonte monoespaçada</strong>; acento teal</td>
+<td>3</td>
+<td>2–3</td>
+<td>3</td>
+<td>2</td>
+<td>Não</td>
+<td>CISSFront à esquerda e dentro do "cupom"</td>
+<td>Pix via SiTef, <strong>sem QR visível</strong></td>
+</tr>
+<tr>
+<td><strong>TOTVS Consinco / WinThor</strong> (<a href="https://www.youtube.com/watch?v=g32B5LkFFX8">vídeo</a>, <a href="https://www.youtube.com/watch?v=O_hEOk3al7A">vídeo</a>, <a href="https://www.youtube.com/watch?v=izV_mvUi1tk">vídeo</a>)</td>
+<td>vídeos 2021, 2022 e 12/2025 · <strong>B</strong></td>
+<td>PDV Java em Ubuntu MATE; tela cheia ou 1024×768 (<a href="https://tdn.totvs.com/download/attachments/390412591/Tutorial%20PDV%20JAVA.pdf?api=v2">TDN PDF</a>)</td>
+<td>Teclado (A, D, R, T, F1–F5) (<a href="https://tdn.totvs.com/display/public/PCS/2075+-+Frente+de+Caixa+-+DR">TDN 2075</a>)</td>
+<td>Claro; rótulos pretos, numerais coloridos e faixa teal #107496</td>
+<td>2</td>
+<td><strong>5</strong></td>
+<td>4</td>
+<td>1–2</td>
+<td><strong>Sim: fundo de campanha, logo da rede, barra colorida; logo PNG e gradiente de 2 cores configuráveis</strong></td>
+<td>Discreta ou ausente</td>
+<td><strong>QR Pix grande no centro (2021)</strong></td>
+</tr>
+<tr>
+<td><strong>Arius</strong> (<a href="https://www.youtube.com/watch?v=2uAs0EK5xxI">vídeo</a>)</td>
+<td>vídeos verticais em loja 08/2022 · <strong>B</strong></td>
+<td>Linux (<a href="https://arius.com.br/arius-loja/">Arius</a>)</td>
+<td>Touch + teclado; teclado numérico 3×4 na tela</td>
+<td>Creme com cabeçalho azul; "Total" vermelho; seleção laranja</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>Possível (logo azul parcial, a confirmar)</td>
+<td>"A" da Arius no topo</td>
+<td>Não vista</td>
+</tr>
+<tr>
+<td><strong>Zanthus</strong> (<a href="https://www.youtube.com/watch?v=bz5Yq0NG0rw">vídeo</a>, <a href="https://www.youtube.com/watch?v=845ASBHgukc">vídeo</a>)</td>
+<td>vídeos 2016 e 2012 · <strong>B</strong> (muito defasada)</td>
+<td>Interface em navegador (<code>file:///C:/Zanthus/Zeus/Interface/index.html</code>); Linux no histórico</td>
+<td>Teclado; barra de ícones com F1–F7</td>
+<td>Claro azul #D8E1F0; skin vermelha "30 anos Bistek" em 2012</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td><strong>Sim (skin completa do Bistek)</strong></td>
+<td>Marca-d'água ZEUS no login</td>
+<td>Não vista</td>
+</tr>
+<tr>
+<td><strong>PDVSysmo</strong> (<a href="https://www.youtube.com/watch?v=WuvDoLTWlk8">vídeo</a>)</td>
+<td>animação 2013 · <strong>C</strong> (muito defasada); Veraz sem tela</td>
+<td>Veraz "multiplataforma", só NFC-e (<a href="https://br.linkedin.com/posts/sysmo-sistemas-ltda_pdv-pdvsysmoveraz-varejotech-activity-7000578859175698434-9SuO">LinkedIn</a>)</td>
+<td>Teclado</td>
+<td>Azul royal com barras amarelas (skeuomórfico)</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>Não visto</td>
+<td>PDVSysmo</td>
+<td>Não vista</td>
+</tr>
+<tr>
+<td><strong>Linx Big Farma</strong> (<a href="https://www.youtube.com/watch?v=rg08AclGMIY">vídeo</a>)</td>
+<td>vídeo 07/2019 · <strong>B</strong> (farmácia)</td>
+<td>Windows/Delphi</td>
+<td>Teclado</td>
+<td>Formulário branco com bloco de totais roxo-escuro #1A0051</td>
+<td>1–2</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>Não</td>
+<td>Logo Linx</td>
+<td>Não vista</td>
+</tr>
+<tr>
+<td><strong>TOTVS PDV Omni</strong> (tablet) (<a href="https://www.youtube.com/watch?v=QU2CyiG2ndM">vídeo</a>)</td>
+<td>vídeo 12/2025 · <strong>B</strong></td>
+<td>Tablet em pé</td>
+<td>Touch</td>
+<td>Branco minimalista, ilustração flat</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Não visto</td>
+<td>Não vista</td>
+<td>Não vista</td>
+</tr>
+<tr>
+<td><strong>RP Info RPDV</strong> (<a href="https://www.youtube.com/watch?v=yo-pNokLo5U">vídeo</a>)</td>
+<td>só vinheta de marca, 2021 · <strong>D</strong></td>
+<td>Windows e Linux (<a href="https://www.rpinfo.com.br/produto/rpdv/51">RP Info</a>)</td>
+<td>Não visto</td>
+<td>Não visto</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Não visto</td>
+<td>—</td>
+<td><strong>Sim, documentado</strong>: QR na tela da operadora, na do cliente e no pinpad (<a href="https://www.rpinfo.com.br/blog/varejistas-podem-aderir-ao-pix-via-sistema-rp-info/212">RP Info</a>)</td>
+</tr>
+<tr>
+<td>Solidcon Dorsal, Sysmo Veraz</td>
+<td>sem tela · <strong>D</strong></td>
+<td>Dorsal com modo touch e galeria de pesáveis (<a href="https://solidcon.com.br/blog-solidcon/pdv-para-supermercado-com-monitor-touch-screen/">Solidcon</a>)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Fotos de produto por loja (Solidcon)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>A tabela mostra um padrão que vale destacar. <strong>Personalização pelo varejista existe, mas está escondida nos fornecedores de grande porte</strong>: skin completa no Zanthus/Bistek, fundo de campanha e barra vermelha no Consinco/Baita, logo PNG e gradiente de duas cores documentados no WinThor (<a href="https://tdn.totvs.com/download/attachments/390412591/Tutorial%20PDV%20JAVA.pdf?api=v2">TDN PDF p. 38</a>), coluna de banner no SysPDV. Nenhum deles transforma isso em argumento de venda, e nenhuma página de produto do grupo de supermercado oferece "tela com a marca do varejista". Na direção oposta, VR, Hiper, CISSFront, GDOOR e Linx põem a <strong>marca do fornecedor como protagonista</strong> da tela. O Consinco é o único em que a marca TOTVS praticamente some.</p>
+<h3 id="referencias-globais-de-pdv-operado">Referências globais de PDV operado</h3>
+<table>
+<thead>
+<tr>
+<th>Referência</th>
+<th>Evidência: data · classe</th>
+<th>Tema e paleta</th>
+<th>Mod.</th>
+<th>Leg.</th>
+<th>Hier.</th>
+<th>Toque</th>
+<th>Slot do varejista</th>
+<th>Marca do fornecedor</th>
+<th>CTA de pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Oracle Xstore 25 (Redwood)</strong> (<a href="https://docs.oracle.com/en/industries/retail/retail-xstore-point-of-service/25.0/rpxmo/img/tabletsalescreen2.png">docs</a>)</td>
+<td>docs 01–05/2025 · <strong>A</strong></td>
+<td>Off-white #F7F6F4 + painéis marrom-carvão; serifa no título</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td>4</td>
+<td>Foto lifestyle na home ("Redwood Retailer")</td>
+<td>ORACLE no cabeçalho</td>
+<td>Botão preto "Amount Due"</td>
+</tr>
+<tr>
+<td>Oracle Xstore Classic (<a href="https://www.youtube.com/watch?v=YF9_bPuAN4w">vídeo</a>)</td>
+<td>vídeo 2016 · <strong>B</strong></td>
+<td>Cinza, vermelho, teclas F navy, status multicolor</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>Banner</td>
+<td>Xstore</td>
+<td>"Amount Due" na faixa</td>
+</tr>
+<tr>
+<td><strong>Extenda Hii Checkout</strong> (<a href="https://www.extendaretail.com/products/hii-checkout/">site</a>)</td>
+<td>render 2026 · <strong>A</strong></td>
+<td>Off-white quente #F4F1EE, acento magenta #B0306A</td>
+<td>5</td>
+<td>4</td>
+<td>5</td>
+<td>4</td>
+<td>Não visto</td>
+<td>Nenhuma na UI</td>
+<td>"Payment" magenta</td>
+</tr>
+<tr>
+<td><strong>Aptos ONE</strong> (<a href="https://www.aptos.com/aptos-one">site</a>)</td>
+<td>imagem sem data · <strong>A</strong></td>
+<td>Marrom #3E1B16 + carmim #C8102E (tematizado pelo varejista)</td>
+<td>4</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td><strong>Wordmark do varejista no cabeçalho</strong></td>
+<td>Nenhuma</td>
+<td>"PAY $622.86" com valor no botão</td>
+</tr>
+<tr>
+<td><strong>Toshiba ELERA POS</strong> (<a href="https://tgcs04.toshibacommerce.com/cs/groups/internet/documents/document/ahvy/zv91/~edisp/elera_pos_brochure_usen.pdf">PDF</a>)</td>
+<td>brochura 2022 · <strong>A</strong></td>
+<td>Branco; tiles com cor semântica (verde, vermelho, âmbar)</td>
+<td>4</td>
+<td>4</td>
+<td>5</td>
+<td>3</td>
+<td>Faixa de fidelidade</td>
+<td>Só no bezel</td>
+<td>Verde "PAY BALANCE"</td>
+</tr>
+<tr>
+<td>NCR Voyix POS (nova, clara) (<a href="https://www.ncr.com/platform/retail-applications/checkout/point-of-sale">NCR</a>)</td>
+<td>foto de marketing 2024 · <strong>C</strong></td>
+<td>Branco, acento roxo #6E3FD1, totais lavanda; variante escura</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>Não visto</td>
+<td>NCR VOYIX no cabeçalho</td>
+<td>Roxo sólido</td>
+</tr>
+<tr>
+<td>LS Central (<a href="https://www.youtube.com/watch?v=xcmoJniCaEs">vídeo</a>)</td>
+<td>vídeos 2023–2026 · <strong>B</strong></td>
+<td>Mosaico de cores chapadas</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td><strong>Logo do varejista no pagamento</strong></td>
+<td>LS Retail no rodapé</td>
+<td>"Total" verde</td>
+</tr>
+<tr>
+<td>Diebold Nixdorf Mobile POS (<a href="https://www.youtube.com/watch?v=MxNv60kDDA8">vídeo</a>)</td>
+<td>demo ~2018 · <strong>B</strong></td>
+<td>Branco/cinza, pílulas em caixa-alta</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>—</td>
+<td>DN no rodapé</td>
+<td>Bloco azul "TOTAL"</td>
+</tr>
+<tr>
+<td><strong>Shopify POS '26 / Square</strong> (<a href="https://www.youtube.com/watch?v=37zOjqRl-3Q">vídeo</a>, <a href="https://squareup.com/us/en/point-of-sale/retail">Square</a>)</td>
+<td>2026 · <strong>B/A</strong></td>
+<td>Shopify escuro #161616; Square branco; acento azul</td>
+<td>5</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td><strong>Foto e logo do varejista na tela de bloqueio</strong></td>
+<td>Discreta</td>
+<td>"Checkout $755.08" / "Charge $244.19"</td>
+</tr>
+</tbody>
+</table>
+<p>GK e Flooid não têm imagem utilizável, e a Diebold Nixdorf não tem tela de operador atual publicada. O Xstore 24 documenta ainda um <strong>display do cliente redesenhado com QR configurável</strong> (<a href="https://docs.oracle.com/en/industries/retail/retail-xstore-point-of-service/24.0/rxpro/c_feature_summary.htm">Oracle 24.0</a>). Foi o único display de cliente enterprise documentado. Entre os fornecedores brasileiros, nenhum display de cliente foi visto em imagem.</p>
+<h3 id="padroes-de-mercado-e-boas-praticas-operadora">Padrões de mercado e boas práticas (operadora)</h3>
+<p>As telas globais mais bem avaliadas convergem numa gramática simples. A tela tem <strong>duas zonas contínuas</strong>, cesta com 55–65% da largura e ações com 35–45%. Há <strong>um único CTA de pagamento com o valor dentro do botão</strong> ("PAY $622.86", "Checkout $755.08", "PAY BALANCE"). A paleta é <strong>neutra com um só acento</strong>, e vermelho e verde ficam reservados para semântica (<a href="https://tgcs04.toshibacommerce.com/cs/groups/internet/documents/document/ahvy/zv91/~edisp/elera_pos_brochure_usen.pdf">Toshiba ELERA</a>; <a href="https://www.extendaretail.com/products/hii-checkout/">Extenda</a>). Completam o conjunto um <strong>estado vazio explícito</strong> ("Ready to Scan"), uma <strong>status bar discreta</strong> com rede, terminal e periféricos, e <strong>cliente e fidelidade no topo</strong> da cesta. O Xstore Classic acrescenta três convenções baratas e muito úteis para o caixa brasileiro: <strong>cor por tipo de transação</strong> (azul para venda, vermelho para devolução), <strong>cadeado no botão</strong> que exige permissão e <strong>teclas F1–F12 espelhando os botões</strong> para quem opera por teclado (<a href="https://docs.oracle.com/en/industries/retail/retail-xstore-point-of-service/23.0/rpxug/documentation-and-screen-conventions.htm">Oracle 23.0</a>).</p>
+<p>O Brasil contribui com o que o varejo alimentar de alto giro exige e os PDVs de moda não têm. O <strong>item corrente grande no topo</strong>, com a linha "quantidade × preço = total", aparece no SysPDV, no Hiper e no VR. O <strong>troco em verde e em fonte enorme</strong> vem do SysPDV, e a <strong>sequência Subtotal → Pago → Saldo → Troco com numerais gigantes</strong> vem do Consinco. O <strong>"Falta pagar" em destaque</strong> vem do GDOOR. Os <strong>atalhos rotulados em cada botão</strong> vêm do Hiper, e a <strong>mudança de cor do cabeçalho inteiro em modo de cancelamento</strong> vem do SysPDV. Em evidência ergonômica, há três pontos sólidos. Texto escuro sobre fundo claro (polaridade positiva) favorece leitura e revisão (<a href="https://informahealthcare.com/doi/abs/10.1080/00140139.2013.790485">Ergonomics 2013</a>). Alvos de toque devem ter pelo menos 1 cm físico (<a href="https://www.nngroup.com/articles/touch-target-size/">NN/g</a>). E itens por minuto (IPM) é o KPI que o layout deve servir (<a href="https://www.logile.com/resources/blog/keeping-watch-key-metrics-in-measuring-cashier-performance">Logile</a>). A própria CISS recomenda teclado para "grandes fluxos" e touch como modo "mais visual" (<a href="https://ciss.com.br/cissbox">CISSBox</a>). O PDV de supermercado é, portanto, <strong>teclado-first com toque complementar</strong>, não o contrário.</p>
+<h3 id="anti-padroes-operadora">Anti-padrões (operadora)</h3>
+<p>Os erros recorrentes se agrupam em cinco famílias. A primeira é o <strong>mosaico multicolorido de botões com o mesmo peso</strong>, como no LS Central e no NCR de conveniência, em que nenhum foco se destaca (<a href="https://www.youtube.com/watch?v=xcmoJniCaEs">YouTube</a>). A segunda são as <strong>metáforas legadas que desperdiçam área e legibilidade</strong>: a bobina amarela monoespaçada do CISSFront em pleno 2026 (<a href="https://www.youtube.com/watch?v=nPgXVuox3uE">YouTube</a>) e o emulador de impressora Bematech na tela do Zanthus 2016. A terceira é a <strong>UI em janela Windows com barra de título e barra de tarefas visíveis</strong> (Hiper 2026, SysPDV 2020, DN 2018, LS 2023), que quebra a imersão e rouba espaço. A quarta é a <strong>dependência de códigos numéricos memorizados</strong>, como "105/" e "115/" no SysPDV e "26" e "29" no VR, sem dica na tela. O SysPDV tem ainda manuais de revenda inconsistentes, com a mesma tecla mapeada para funções diferentes (<a href="https://rksolutions.movidesk.com/kb/pt-br/article/189172/syspdv-manual-pdv-frente-de-loja">RK Solutions</a>). A quinta é <strong>texto pequeno em caixa-alta e totais modestos</strong> (Xstore Classic, Linx Empório, CISS), que derrubam a legibilidade à distância. Há também um anti-padrão de marca, mais sutil: <strong>usar a cor de marca como cor de total ou de alerta</strong>. O "Total" vermelho do Arius e as seis cores concorrentes do Consinco disputam a atenção com os estados de erro.</p>
+<h2 id="self-checkout-no-brasil-a-tela-vende-e-o-adesivo-ensina">Self-checkout: no Brasil a tela vende e o adesivo ensina</h2>
+<p>O SCO cresceu rápido no Brasil. O Assaí passou de 118 máquinas em novembro de 2024 para mais de mil em junho de 2025 (<a href="https://www.mobiletime.com.br/noticias/08/11/2024/assai-self-checkout/">Mobile Time</a>; <a href="https://www.em.com.br/emfoco/2026/06/12/adeus-ao-caixa-atacadao-e-assai-estao-espalhando-nova-tecnologia-pelo-pais/">Estado de Minas</a>), e cerca de 12% dos consumidores pagaram sozinhos segundo o Ranking ABRAS 2025 (<a href="https://www.band.com.br/noticias/jornal-da-band/ultimas/autoatendimento-avanca-em-mercados-202602252022">Jornal da Band</a>). O design de tela não acompanhou esse ritmo. Os SCOs brasileiros vistos tratam a tela de atração como <strong>espaço publicitário</strong>: campanha de moda na Renner, Mateus Card no Mateus. As regras ficam no hardware, como "MÁXIMO 20 UNIDADES / PESO MÁXIMO 30 QUILOS" na testeira do Atacadão (<a href="https://www.youtube.com/watch?v=CKn_I093GJk">YouTube</a>) e "Exclusivo para pagamento nos cartões" no Extrabom (<a href="https://www.youtube.com/watch?v=dDfAffcf8hI">YouTube</a>). A marca do fornecedor quase nunca aparece na tela, fica no bezel ou no gabinete (ELGIN, VIDEOSOFT, Perto). Um aviso importante: <strong>telas brasileiras de Pix QR, CPF na nota, busca de hortifrúti e intervenção não foram vistas em nenhum varejista</strong>, e a evidência dessas etapas é só textual.</p>
+<h3 id="quadro-comparativo-sco-no-brasil-varejistas-e-fornecedores">Quadro comparativo: SCO no Brasil (varejistas e fornecedores)</h3>
+<p>Notas de 1 a 5: Clar. = clareza visual, Orient. = orientação e affordance, Marca = expressão de marca, Acess. = pistas de acessibilidade.</p>
+<table>
+<thead>
+<tr>
+<th>SCO (software/hardware)</th>
+<th>Evidência: data · classe</th>
+<th>Orientação e tela</th>
+<th>Clar.</th>
+<th>Orient.</th>
+<th>Marca</th>
+<th>Acess.</th>
+<th>Ajuda visível na tela</th>
+<th>Pix na tela</th>
+<th>Marca na tela</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Renner</strong> (Videosoft; Storex, de Linx para TOTVS) (<a href="https://www.youtube.com/watch?v=0C5E02nEoUk">vídeo</a>, <a href="https://www.youtube.com/watch?v=qqk-bROac-w">vídeo</a>)</td>
+<td>~2023–2025 · <strong>B</strong></td>
+<td>Retrato ~21–24"; RFID</td>
+<td>4</td>
+<td>3</td>
+<td>5</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Renner (campanha e logo); Videosoft no hardware</td>
+</tr>
+<tr>
+<td><strong>Grupo Mateus</strong> (<a href="https://www.youtube.com/watch?v=esMb8YJ-3AI">vídeo</a>)</td>
+<td>~09/2026 · <strong>B</strong></td>
+<td>Retrato ~21–24"</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Só Mateus (degradê roxo→laranja)</td>
+</tr>
+<tr>
+<td><strong>Assaí</strong> (Perto/Laurenti) (<a href="https://www.mobiletime.com.br/noticias/08/11/2024/assai-self-checkout/">Mobile Time</a>)</td>
+<td>foto de imprensa 11/2024 · <strong>C</strong></td>
+<td>Paisagem ~15"; monitores de câmera</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Assaí no ambiente; número do caixa em círculo</td>
+</tr>
+<tr>
+<td><strong>Atacadão</strong> (Perto) (<a href="https://www.youtube.com/watch?v=CKn_I093GJk">vídeo</a>)</td>
+<td>~2024 · <strong>C</strong></td>
+<td>Paisagem ~15"</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Gabinete nas cores da marca; "TOTAL DA COMPRA" em vermelho</td>
+</tr>
+<tr>
+<td><strong>Semar "Auto Caixa"</strong> (Elgin) (<a href="https://www.youtube.com/watch?v=WyBKofKwKCs">vídeo</a>)</td>
+<td>~12/2026 · <strong>B</strong></td>
+<td>Paisagem ~15"; sinaleiro</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Marca de serviço "Auto Caixa"; ELGIN no bezel</td>
+</tr>
+<tr>
+<td><strong>Kawakami</strong> (<a href="https://www.youtube.com/watch?v=WyAgmXIDLms">vídeo</a>)</td>
+<td>~2024 · <strong>B</strong></td>
+<td>Retrato ou quadrada</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Logo, mascote e CTA verde "INICIE AQUI"</td>
+</tr>
+<tr>
+<td><strong>TOTVS PDV Omni SCO</strong> (<a href="https://www.youtube.com/watch?v=8Y4qkmJ4kCk">vídeo</a>)</td>
+<td>mockup ~2024 · <strong>C</strong></td>
+<td>Retrato</td>
+<td>4</td>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td><strong>"Supervisor"</strong> no topo</td>
+<td>Não vista</td>
+<td>Nenhum espaço de marca no mockup</td>
+</tr>
+<tr>
+<td><strong>SysPDV / Elgin</strong> (<a href="https://www.youtube.com/watch?v=AhTKrQtQxjw">vídeo</a>)</td>
+<td>feira ~2023 · <strong>B</strong></td>
+<td>Paisagem ~15"</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>2</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Atração com logo SysPDV</td>
+</tr>
+<tr>
+<td><strong>Perto / PDVSysmo (Caitá)</strong> (<a href="https://www.youtube.com/watch?v=VMytMt22fyM">vídeo</a>)</td>
+<td>~2023–2026 · <strong>B</strong></td>
+<td>Paisagem ~15"; tabela densa</td>
+<td>2</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>RP Info (São Vicente)</strong> (<a href="https://www.youtube.com/watch?v=oS8cOo94SU8">vídeo</a>)</td>
+<td>~2016 · <strong>B</strong> (muito defasada)</td>
+<td>Paisagem; botões turquesa #2BB3B1 e laranja #E8743B</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+<td>Não vista</td>
+<td>Não vista</td>
+<td>Logo do varejista serigrafada no gabinete</td>
+</tr>
+</tbody>
+</table>
+<p>O case do Supermercado Magia, cliente RP Info, informa que o self-checkout responde por cerca de 10% das vendas da loja (<a href="https://rpinfo.com.br/blog/self-checkouts-do-supermercado-magia-realizam-10-das-vendas-da-loja/215">RP Info</a>). O RPDV é "adaptável para Self Checkout" (<a href="https://www.rpinfo.com.br/produto/rpdv/51">RP Info</a>), mas a única tela de SCO RP vista é de cerca de 2016.</p>
+<h3 id="referencias-globais-de-sco">Referências globais de SCO</h3>
+<table>
+<thead>
+<tr>
+<th>Referência</th>
+<th>Evidência: data · classe</th>
+<th>Orientação</th>
+<th>Clar.</th>
+<th>Orient.</th>
+<th>Marca</th>
+<th>Acess.</th>
+<th>Padrões notáveis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lidl / Diebold Nixdorf</strong> (<a href="https://www.youtube.com/watch?v=0EMMf1W-7nk">vídeo</a>, <a href="https://www.youtube.com/watch?v=N2Mp4vsLEXQ">vídeo</a>)</td>
+<td>~2025–06/2026 · <strong>B</strong></td>
+<td>Paisagem ~15"</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>3</td>
+<td>"Card Payments Only" na atração; "Touch to start" e "Use own bags"; <strong>"? Help" fixo</strong>; grade 3×2 de fotos reais para itens sem código; "Thanks" com fotos de hortifrúti</td>
+</tr>
+<tr>
+<td><strong>Tesco / NCR</strong> (<a href="https://www.youtube.com/watch?v=BLvgJhBzO4I">vídeo</a>, <a href="https://www.youtube.com/watch?v=5e-u_OWW3Ek">vídeo</a>)</td>
+<td>~2023–2025 · <strong>B</strong></td>
+<td>Paisagem</td>
+<td>4</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
+<td><strong>Último item com foto e preço grande</strong>; trilho fixo "Assistance / Find item / Own bag"; <strong>bloco azul de TOTAL com pílula "Pay"</strong></td>
+</tr>
+<tr>
+<td><strong>Toshiba System 7</strong> (<a href="https://www.youtube.com/watch?v=dGhOAkEvxaA">vídeo</a>)</td>
+<td>~2023 · <strong>B</strong></td>
+<td>Paisagem</td>
+<td>4</td>
+<td>5</td>
+<td>2</td>
+<td>3</td>
+<td>Grade de frutas com PLU, teclado QWERTY, <strong>"Search By Image"</strong>, Cancel vermelho e ajuda amarela</td>
+</tr>
+<tr>
+<td><strong>Walmart / NCR</strong> (<a href="https://www.youtube.com/watch?v=6xZ6Unndheo">vídeo</a>)</td>
+<td>~2025 · <strong>B</strong></td>
+<td>Paisagem</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td>Minimalista: "Pay $10.93", peso da balança, <strong>"? I need help" fixo</strong></td>
+</tr>
+<tr>
+<td><strong>Target / Elo</strong> (<a href="https://techxplore.com/news/2025-10-industry-checkouts-visually-impaired-shoppers.html">TechXplore</a>)</td>
+<td>10/2025 · <strong>D</strong> (tela não vista)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>5 declarado</td>
+<td>Controle tátil, botões físicos, fone com volume, ícones de alto contraste</td>
+</tr>
+</tbody>
+</table>
+<h3 id="padroes-de-mercado-e-boas-praticas-sco">Padrões de mercado e boas práticas (SCO)</h3>
+<p>A boa prática global se resume a <strong>pôr orientação na tela e marca na fotografia</strong>. A atração do Lidl tem duas camadas: mídia de marca e uma faixa fixa com restrição ("Card Payments Only"), CTA e "Help". Esse é o modelo a seguir. Na tela de escaneamento, a Tesco mostra <strong>último item em destaque com foto</strong>, um <strong>trilho lateral de ações sempre no mesmo lugar</strong> e um <strong>bloco de total na cor da marca com "Pagar" grande</strong>. Para itens sem código, Lidl e Toshiba usam <strong>grade fotográfica com categorias, busca por texto e busca por imagem</strong>. O estado da arte em 2025–2026 é uma câmera sobre a balança que sugere <strong>uma lista curta de candidatos</strong> para o cliente confirmar, com NCR Picklist Assist e DN Smart Vision (<a href="https://www.ncrvoyix.com/retail/self-checkout">NCR Voyix</a>; <a href="https://s27.q4cdn.com/808990265/files/doc_news/EDEKA-Beckesepp-Uses-Self-Service-Checkouts-with-AI-powered-Fresh-Produce-Recognition-and-Age-Verification-Solutions-from-Diebold-Nix-XN8HM.pdf">DN/EDEKA</a>). A DN declara queda de 12–15 s para 3 s por item, mas o número é do próprio fornecedor (<a href="https://builders.intel.com/docs/networkbuilders/dn_blogpost_nrf26_final.pdf">DN/Intel</a>). Nas exceções, a direção é <strong>corrigir sem acusar</strong>: o sistema "politely nudges" o cliente para escanear o item esquecido (<a href="https://www.nacsmagazine.com/issues/october-2026/checking-in-on-checking-out">NACS</a>).</p>
+<p>A verificação de idade merece atenção própria. Ela responde por <strong>40–50% das intervenções em SCO</strong>, segundo a NCR citada pela Yoti (<a href="https://cdn.aws.yoti.com/wp-content/uploads/2023/11/AE_Retail_Report_V10.pdf">Yoti</a>). Por isso a tela deve avisar no momento do escaneamento, sem bloquear o resto da compra, e mostrar progresso enquanto o atendente não chega. O consumidor também valoriza o <strong>total corrente sempre visível</strong>, apontado pela Caper como o recurso mais elogiado dos seus carrinhos (<a href="https://www.caper.ai/">Caper</a>). No Brasil, os CTAs de início vistos já são diretos ("INICIE AQUI", "Clique na tela pra iniciar", "toque na tela para começar"). O que falta é levá-los para uma faixa fixa e legível.</p>
+<h3 id="anti-padroes-sco">Anti-padrões (SCO)</h3>
+<p>O anti-padrão brasileiro mais claro é a <strong>atração promocional que não diz o que fazer</strong>. O Assaí usa arte de campanha densa numa tela de 15", e Renner e Mateus reduzem a instrução a uma linha pequena sobre a foto. O segundo é deixar <strong>regras só no adesivo</strong>: o adesivo se desgasta e não chega ao leitor de tela. O terceiro é a <strong>tabela de carrinho estilo ERP</strong>, com botões pequenos, no Perto/Sysmo do Caitá. O quarto é o <strong>vermelho de marca usado como cor de total</strong>, como no "TOTAL DA COMPRA" do Atacadão, que colide com o vermelho de erro. Outros problemas aparecem em vários casos: contraste baixo (azul-claro sobre cinza-claro no "Auto Caixa", botão "Pagar" claro no mockup TOTVS), <strong>ausência de ajuda, idioma e acessibilidade em todas as telas brasileiras vistas</strong> e conferência de divergência de peso feita de modo constrangedor, que gera reclamação no Reclame Aqui (<a href="https://www.reclameaqui.com.br/supper-rissul/cliente-se-sente-constrangido-e-exposto-por-conferencia-grosseira-no-self-checkout-do-rissul_vUUW4joUwG1dnpFt/">Rissul</a>). Lá fora, o feed de vídeo do próprio cliente na tela foi percebido como acusatório na Austrália (<a href="https://au.finance.yahoo.com/news/coles-and-woolworths-anti-theft-measures-assumes-worst-of-shoppers-022012624.html">Yahoo Finance AU</a>). No Assaí, o problema de UX declarado é <strong>bipar fardo unidade por unidade</strong> (<a href="https://www.mobiletime.com.br/noticias/08/11/2024/assai-self-checkout/">Mobile Time</a>), o que pede um passo explícito de "quantas unidades?".</p>
+<h2 id="regulacao-brasileira-define-sete-blocos-obrigatorios-de-tela">Regulação brasileira define sete blocos obrigatórios de tela</h2>
+<p>As telas padrão precisam reservar espaço para elementos que não são de design, são de lei. Em 2026, o PDV brasileiro é <strong>NFC-e na prática</strong>: São Paulo vedou o CF-e-SAT a partir de 01/01/2026 (<a href="https://online.crcsp.org.br/portal/noticias/noticia.asp?c=10087">CRCSP</a>), e o Ceará encerrou o MFE na mesma data (<a href="https://www.contabeis.com.br/noticias/73536/ceara-encerra-mfe-e-cf-e-migracao-para-nfc-e-comeca-em-2026/">Contábeis</a>). Por isso nenhuma tela nova deve prever SAT, MFE ou PAF-ECF. A tabela consolida o que cada tela precisa mostrar ou suportar.</p>
+<table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Base e status (dez/2026)</th>
+<th>Onde aparece nas telas RP</th>
+<th>Regra de design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NFC-e e contingência</strong></td>
+<td>Modelo 65 obrigatório; em contingência (tpEmis=9), PE exige transmitir em até 24 h e imprimir "NFC-e EMITIDA EM CONTINGÊNCIA"; o prazo varia por UF (<a href="https://www.sefaz.pe.gov.br/Servicos/Nota-Fiscal-de-Consumidor-Eletronica/Paginas/contingencia.aspx">SEFAZ-PE</a>; <a href="https://nfe.io/docs/documentacao/nota-fiscal-consumidor/integracao-api/contingencia-offline-nfce/">NFE.io</a>)</td>
+<td>Chip de status SEFAZ no cabeçalho; estado de contingência; finalização; comprovante digital</td>
+<td>Badge âmbar persistente com contador de notas pendentes e tempo restante; texto fixo, nunca só cor</td>
+</tr>
+<tr>
+<td><strong>Tributos (Lei 12.741)</strong></td>
+<td>"Valor aproximado" dos tributos, por documento ou painel (<a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12741.htm">Planalto</a>)</td>
+<td>Finalização, display do cliente, comprovante</td>
+<td>Bloco fiscal travado</td>
+</tr>
+<tr>
+<td><strong>IBS/CBS/IS informativo</strong></td>
+<td>NT 2025.002-RTC v1.61 (dez/2026) no XML (<a href="https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf">CGIBS</a>); bloco "TRIBUTOS MERAMENTE INFORMATIVOS" no DANFE NFC-e v6.1 é <strong>proposta</strong>; não pode ser somado ao vTotTrib (<a href="https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-08-nfc-e-manual-de-padroes-tecnicos-versoes-2-00-e-3-00-versao-6-1-reforma-tributaria-danfe-nfc-e-recebe-proposta-de-ajuste">Senior</a>)</td>
+<td>Finalização e comprovante; opcionalmente por item</td>
+<td>Componente configurável (só total ou por item), separado visualmente do bloco da Lei 12.741, com o texto "já incluso no preço"</td>
+</tr>
+<tr>
+<td><strong>Pix</strong></td>
+<td>QR dinâmico e "Pix Copia e Cola" com nomenclatura obrigatória (<a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao7-4.pdf">BCB UX</a>); marca com símbolo + logotipo e área de proteção (<a href="https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf">BCB marca</a>); Pix por aproximação sem teto de R$ 500 desde 01/10/2026, ainda só em Android (<a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/pix-por-aproximacao-deixa-de-ter-teto-de-r-500-partir-desta-quinta">Agência Brasil</a>; <a href="https://www.correio24horas.com.br/economia/fim-de-teto-do-pix-por-aproximacao-de-r500-esbarra-em-disputa-com-a-apple-e-deixa-iphone-de-fora-0626">Correio 24h</a>)</td>
+<td>Telas Pix da operadora, do cliente e do SCO</td>
+<td>Marca Pix é ativo de terceiro <strong>travado</strong>; QR grande com valor, expiração e estados</td>
+</tr>
+<tr>
+<td><strong>TEF e vales PAT</strong></td>
+<td>CliSiTef separa mensagens de operador e de cliente (<a href="https://www.projetoacbr.com.br/forum/tags/CliSiTef/">ACBr</a>); interoperabilidade de VA/VR prevista para nov/2026 pelo Decreto 12.712/2025 (<a href="https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/programa-de-alimentacao-do-trabalhador-pat/perguntas-e-respostas-maio2026.pdf">MTE</a>)</td>
+<td>TEF, pagamento, display do cliente</td>
+<td>Duas áreas de mensagem; um método genérico "Vale-alimentação/refeição" no lugar de um botão por bandeira</td>
+</tr>
+<tr>
+<td><strong>CPF e LGPD</strong></td>
+<td>CPF não pode ser condição para a compra (<a href="https://www.em.com.br/emfoco/2026/01/12/comunicado-para-todos-que-informam-o-cpf-ao-comprar-em-supermercados-em-2026/">Estado de Minas</a>); consentimento genérico é nulo (<a href="https://www.migalhas.com.br/depeso/341436/seu-cpf-por-favor-consentimento-no-estabelecimento-fisico">Migalhas</a>); ANPD fiscalizou fidelidade em farmácias (<a href="https://www.gov.br/anpd/pt-br/assuntos/noticias/NotaTcnican4.2022.CGTP.ANPD.pdf">ANPD</a>)</td>
+<td>Identificação do cliente (operadora e SCO)</td>
+<td><strong>Separar "CPF na nota" (fiscal) de "Clube/fidelidade" (consentimento específico com finalidade)</strong>; CPF mascarado na tela</td>
+</tr>
+<tr>
+<td><strong>Idade e álcool</strong></td>
+<td>ECA art. 243 prevê detenção de 2 a 4 anos; art. 258-C prevê multa de R$ 3 mil a R$ 10 mil e interdição (<a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13106.htm">Planalto</a>); PL 3096/2023 em tramitação</td>
+<td>Intervenção no SCO; alerta na operadora</td>
+<td>Bloqueio do item até liberação por atendente; chip "+18" na linha do item</td>
+</tr>
+<tr>
+<td><strong>Preço por unidade</strong></td>
+<td>Lei 10.962 art. 2º-A e CDC art. 6º, XIII: preço por kg/L/m (<a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/L13175.htm">Planalto</a>; <a href="https://www.mpmg.mp.br/data/files/E0/25/3A/E1/D5CF081089C6EFF7760849A8/Notas%20Tecnicas-CDC-NT%2001-2022-Definicao%20e%20criterios%20aplicacao%20precificacao%20unidade%20de%20medida-Art.6-Inciso%20XIII-CDC-Procon-MG-24mai2022.pdf">Procon-MG</a>)</td>
+<td>Consulta de preço, pesagem, linha do item, display do cliente, SCO</td>
+<td>Sublinha "R$ x,xx/kg" sempre presente em pesáveis e fracionados</td>
+</tr>
+<tr>
+<td><strong>Acessibilidade</strong></td>
+<td>NBR 15250 (por analogia): fonte ≥ 14 sem serifa, comandos entre 0,80 e 1,20 m, alternativa ao touch, nunca só cor (<a href="https://www.mprj.mp.br/documents/20184/74453/nbr_15250_2005_caixa_auto_atendimento.pdf">NBR 15250</a>); NBR 17060 para apps (<a href="https://www.mobiletime.com.br/noticias/26/10/2022/apps-ganham-norma-tecnica-de-acessibilidade-da-abnt/">Mobile Time</a>); Bahia exige atendimento assistido a PcD em supermercados (<a href="https://portal6.com.br/2026/03/27/nova-regra-para-supermercados-como-assai-carrefour-e-atacadao-coloca-proibicoes-rigorosas-e-muda-atendimento-em-2026/">Portal 6</a>)</td>
+<td>Todas; especialmente o SCO</td>
+<td>Modo de alto contraste e fonte grande, modo "baixo alcance", ajuda persistente, fone e teclado PIN como alternativa</td>
+</tr>
+</tbody>
+</table>
+<h2 id="proposta-de-telas-padrao-rp-nucleo-travado-vitrine-do-varejista">Proposta de telas padrão RP: núcleo travado, vitrine do varejista</h2>
+<p>Tudo o que segue nesta seção é <strong>proposta de design</strong>, construída a partir do benchmark. Não é prática verificada de mercado. A tese tem quatro partes. A RP deve combinar a <strong>legibilidade bruta do Consinco e do SysPDV</strong> (item corrente e total enormes, troco em cor), a <strong>limpeza do VR e do Extenda</strong> (fundo neutro, um único acento, status em chips), os <strong>atalhos rotulados do Hiper e do Xstore</strong> e a <strong>orientação persistente do Lidl e da Tesco</strong> no SCO. Por cima disso entra o diferencial que nenhum concorrente brasileiro vende: <strong>uma vitrine controlada para a marca do varejista</strong>, sem que ela consiga quebrar legibilidade, semântica ou conformidade.</p>
+<h3 id="principios-que-valem-para-as-duas-familias-de-telas">Princípios que valem para as duas famílias de telas</h3>
+<p>São seis princípios. Primeiro, <strong>uma tarefa por tela e um CTA principal por tela</strong>, e no CTA de pagamento o valor vai dentro do botão. Segundo, <strong>cor nunca sozinha</strong>: todo estado combina cor, ícone e texto, conforme NBR 15250 e EAA. Terceiro, <strong>tamanhos definidos em milímetros, não em pixels</strong>. Um alvo de 15 mm corresponde a cerca de 83 px num monitor de 15,6" Full HD, mas a só 61 px num de 21,5" Full HD (cálculo próprio a partir da densidade de pixels). Por isso os tokens de dimensão devem ser convertidos pela densidade real do monitor homologado. Quarto, <strong>tema claro por padrão</strong> (polaridade positiva), com tema escuro opcional só para ambientes de pouca luz. Quinto, <strong>teclado-first na operadora</strong>, com toda função alcançável por tecla rotulada e o toque como atalho. Sexto, <strong>SCO assistido por desenho</strong>: ajuda sempre no mesmo lugar, exceções sem acusar o cliente e um modo atendente sobreposto.</p>
+<h3 id="modelo-de-tokens-e-tema-tres-camadas-uma-porta-de-entrada-para-o-cliente">Modelo de tokens e tema: três camadas, uma porta de entrada para o cliente</h3>
+<p>O tema segue o modelo em camadas descrito por Brad Frost: experiência núcleo, depois tema de marca, depois camada white-label que normalmente sobrescreve só cor e tipografia (<a href="https://bradfrost.com/blog/post/the-many-faces-of-themeable-design-systems/">Brad Frost</a>). Os tokens ficam no formato estável <strong>DTCG 2025.10</strong>, com Git como fonte de verdade (<a href="https://w3.org/community/design-tokens/2025/10/28/design-tokens-specification-reaches-first-stable-version/">W3C DTCG</a>; <a href="https://martinfowler.com/articles/design-token-based-ui-architecture.html">Martin Fowler</a>). As camadas são <code>core</code> (dimensões, tipografia, semântica), <code>rp-base</code> (marca RP) e <code>tenant/&lt;cliente&gt;</code>, resolvidas pelo módulo Resolver. O cliente só escreve na camada <code>tenant</code>, e o build rejeita qualquer chave fora da lista permitida.</p>
+<pre><code class="language-json">{
+  &quot;core&quot;:   { &quot;color&quot;: { &quot;semantic&quot;: { &quot;success&quot;: &quot;#067647&quot;, &quot;danger&quot;: &quot;#B42318&quot;, &quot;warning&quot;: { &quot;fill&quot;: &quot;#F79009&quot;, &quot;text&quot;: &quot;#B54708&quot;, &quot;surface&quot;: &quot;#FEF0C7&quot; }, &quot;info&quot;: &quot;#5073B9&quot; },
+                         &quot;text&quot;: { &quot;primary&quot;: &quot;#19242F&quot;, &quot;secondary&quot;: &quot;#343C4A&quot; },
+                         &quot;surface&quot;: { &quot;base&quot;: &quot;#FFFFFF&quot;, &quot;sunken&quot;: &quot;#F4F6FA&quot;, &quot;brandTint&quot;: &quot;#D2DBF0&quot; } },
+              &quot;size&quot;:  { &quot;target&quot;: { &quot;operator&quot;: &quot;15mm&quot;, &quot;kiosk&quot;: &quot;20mm&quot; }, &quot;font&quot;: { &quot;min&quot;: &quot;16px@1080p&quot; } } },
+  &quot;rp-base&quot;:{ &quot;color&quot;: { &quot;chrome&quot;: &quot;#20295B&quot;, &quot;logoRed&quot;: &quot;#D51317&quot;, &quot;cyan&quot;: &quot;#29ABE2&quot;, &quot;grafite&quot;: &quot;#343C4A&quot; },
+              &quot;font&quot;:  { &quot;brand&quot;: &quot;Raleway&quot;, &quot;support&quot;: &quot;Helvetica Neue&quot; } },
+  &quot;tenant/&lt;cliente&gt;&quot;: { &quot;logo&quot;: { &quot;onLight&quot;: &quot;logo-claro.svg&quot;, &quot;onDark&quot;: &quot;logo-escuro.svg&quot; },
+              &quot;accent&quot;: { &quot;seed&quot;: &quot;#XXXXXX&quot; }, &quot;media&quot;: { &quot;attract&quot;: [&quot;...&quot;] }, &quot;copy&quot;: { &quot;welcome&quot;: &quot;...&quot;, &quot;thanks&quot;: &quot;...&quot; } }
+}
+</code></pre>
+<p>A paleta da RP vem do manual de identidade 2025 (<a href="https://rpinfo.com.br/views/geral/img/Manual-RP-2025.pdf">Manual RP 2025</a>): azul-marinho <strong>#20295B</strong>, vermelho <strong>#D51317</strong>, ciano <strong>#29ABE2</strong>, azul médio <strong>#5073B9</strong> (o manual imprime o hex errado, mas o RGB 80/115/185 corresponde a esse valor), grafite <strong>#343C4A</strong>, quase preto <strong>#19242F</strong> e azul-acinzentado <strong>#D2DBF0</strong>. A tipografia é <strong>Raleway</strong> (principal) com <strong>Helvetica Neue</strong> (apoio). Os contrastes abaixo foram calculados pela fórmula WCAG e mostram onde cada cor pode entrar.</p>
+<table>
+<thead>
+<tr>
+<th>Par de cores</th>
+<th>Contraste</th>
+<th>Uso permitido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Branco sobre azul-marinho #20295B</td>
+<td><strong>13,7:1</strong></td>
+<td>Barra de sistema RP, cabeçalhos escuros, logo RP branco</td>
+</tr>
+<tr>
+<td>#19242F sobre branco</td>
+<td><strong>15,7:1</strong></td>
+<td>Texto principal</td>
+</tr>
+<tr>
+<td>Branco sobre vermelho RP #D51317</td>
+<td>5,3:1</td>
+<td>Tecnicamente aceitável, mas <strong>reservado ao logo</strong> (ver conflito abaixo)</td>
+</tr>
+<tr>
+<td><strong>Vermelho RP #D51317 sobre azul-marinho #20295B</strong></td>
+<td><strong>2,6:1</strong></td>
+<td><strong>Reprovado</strong>: o logo colorido não pode ir sobre a barra marinho; lá vai o logo branco</td>
+</tr>
+<tr>
+<td>Branco sobre ciano #29ABE2</td>
+<td>2,6:1</td>
+<td>Reprovado para texto; o ciano só aceita texto escuro (#19242F dá 6,0:1)</td>
+</tr>
+<tr>
+<td>Branco sobre azul médio #5073B9</td>
+<td>4,7:1</td>
+<td>Cor semântica de "informação" (marca RP reaproveitada)</td>
+</tr>
+<tr>
+<td>Branco sobre perigo #B42318</td>
+<td>6,6:1</td>
+<td>Erro e cancelamento</td>
+</tr>
+<tr>
+<td>Branco sobre sucesso #067647</td>
+<td>5,7:1</td>
+<td>Pago, aprovado, troco</td>
+</tr>
+<tr>
+<td>#19242F sobre âmbar #F79009</td>
+<td>6,7:1</td>
+<td>Atenção, aguardando, contingência</td>
+</tr>
+</tbody>
+</table>
+<p>O <strong>conflito do vermelho RP</strong> precisa ser resolvido por regra, não por gosto. Num PDV, vermelho significa erro, cancelamento e "falta pagar". Se o vermelho do "p" da RP aparecer em botões ou realces, a operadora deixa de distinguir marca de alarme. Por isso a regra é: <strong>#D51317 existe apenas dentro do arquivo do logo</strong>. O perigo usa um vermelho mais escuro, <strong>#B42318</strong>, sempre com ícone, texto e superfície própria (#FEF3F2), nunca sozinho. Na barra de sistema azul-marinho, o selo RP usa o <strong>logo branco</strong>, o que elimina de vez o vermelho da moldura do produto.</p>
+<p><strong>Cor de destaque do cliente: uma porta de entrada com pipeline automático (proposta).</strong> O varejista informa uma única cor (hex). O configurador então segue cinco passos. Primeiro, gera uma paleta tonal em OKLCH ou HCT a partir dessa semente, no método de "cor dinâmica" do Material 3 (<a href="https://developer.android.com/design/ui/mobile/guides/styles/color">Android color</a>; <a href="https://github.com/material-foundation/material-color-utilities/">material-color-utilities</a>). Segundo, escolhe automaticamente o tom de <code>accent.base</code> que tenha pelo menos <strong>3:1 contra a superfície</strong> (componente) e o texto sobre ele (branco ou #19242F) que alcance pelo menos <strong>4,5:1</strong>. Se nenhum tom da mesma matiz passar, escurece ou clareia até passar e mostra o antes e depois. Terceiro, roda um <strong>teste de colisão semântica</strong>: se a matiz da cor do cliente cair perto do vermelho de perigo ou do verde de sucesso (sugestão: ±20° de matiz em OKLCH, com croma alto), o configurador avisa e restringe o acento a papéis decorativos. O CTA principal volta então para o azul-marinho RP. É o caso típico de redes com identidade vermelha, como as skins Bistek e Baita vistas no benchmark. Quarto, mostra uma <strong>prévia obrigatória</strong> em todas as telas (caixa livre, venda, pagamento, atração do SCO) antes de publicar, no espírito do preview e teste da NCR Voyix (<a href="https://www.ncrvoyix.com/retail/self-checkout">NCR Voyix</a>). Quinto, publica centralmente com possibilidade de rollback.</p>
+<p>O acento entra em poucos lugares: o filete de 4 px sob o cabeçalho, o CTA principal ("Finalizar", "Pagar", "Começar"), os botões de início e as ilustrações em duotom do SCO, e os indicadores de etapa. Ele <strong>nunca</strong> entra em status, foco, números de total ou troco, blocos fiscais, marca Pix ou mensagens de erro.</p>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Cliente pode alterar</th>
+<th>Travado (RP)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Logo do varejista (versões para fundo claro e escuro)</td>
+<td>Sim, no slot dedicado</td>
+<td>Tamanho máximo, posição e área de respiro</td>
+</tr>
+<tr>
+<td>Cor de destaque (1 hex)</td>
+<td>Sim, com pipeline de contraste</td>
+<td>Papéis onde ela pode ser aplicada</td>
+</tr>
+<tr>
+<td>Mídia de atração e pós-pagamento do SCO; banner de caixa livre na operadora</td>
+<td>Sim, até a área máxima definida por tela</td>
+<td>Faixa de instruções, CTA e ajuda por cima da mídia</td>
+</tr>
+<tr>
+<td>Textos de boas-vindas e agradecimento; regras da loja ("até 20 itens")</td>
+<td>Sim, com limite de caracteres</td>
+<td>Textos legais e fiscais</td>
+</tr>
+<tr>
+<td>Fonte de display</td>
+<td>Opcional, só em títulos de atração e agradecimento</td>
+<td>Tipografia de números, listas e rótulos</td>
+</tr>
+<tr>
+<td>Ordem de formas de pagamento e teclas F</td>
+<td>Sim (configuração operacional)</td>
+<td>Ícones e marcas de terceiros (Pix, bandeiras)</td>
+</tr>
+<tr>
+<td>Cores semânticas, tamanhos de alvo, layout dos fluxos críticos (pagamento, cancelamento, idade, contingência)</td>
+<td>Não</td>
+<td>Sim</td>
+</tr>
+<tr>
+<td>Selo RP</td>
+<td>Não</td>
+<td>Sim, em todas as telas</td>
+</tr>
+</tbody>
+</table>
+<p>Sobre tipografia: Raleway, fonte de marca da RP, entra em títulos e rótulos. Para preços, totais e quantidades, a exigência é <strong>algarismos alinhados e tabulares</strong> (OpenType <code>lnum</code> e <code>tnum</code>), para que as colunas de valores fiquem alinhadas e os números sejam lidos à distância. Isso precisa ser verificado na versão de Raleway embarcada. Se não atender, os números usam a fonte de apoio. A licença de Helvetica Neue para embarcar no Linux também precisa ser confirmada antes de adotá-la.</p>
+<h3 id="regras-de-marca-rp-fixa-no-canto-cliente-no-cabecalho">Regras de marca: RP fixa no canto, cliente no cabeçalho</h3>
+<p>Não foram encontradas convenções publicadas de "powered by" em PDV ou quiosque. As regras abaixo são proposta, ancoradas no manual da RP: área de proteção igual a 2× a altura da palavra "INFO" e largura mínima digital de <strong>50 px</strong>. No render oficial do manual, "INFO" mede cerca de 1/9 da altura total do logo. Isso dá uma área de proteção de cerca de 22% da altura do logo (medição própria, a confirmar no vetor).</p>
+<table>
+<thead>
+<tr>
+<th>Regra</th>
+<th>Selo RP ("tecnologia RP Info")</th>
+<th>Logo do varejista</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Posição</td>
+<td><strong>Sempre no canto inferior direito da barra de sistema azul-marinho #20295B</strong>, em todas as telas da operadora, do display do cliente e do SCO, inclusive atração, Pix e intervenção</td>
+<td>Canto superior esquerdo do cabeçalho (operadora, SCO, display do cliente); centro da tela no login, na atração e no agradecimento</td>
+</tr>
+<tr>
+<td>Arquivo</td>
+<td><code>rpinfo_lbranca.png</code> (branco) sobre azul-marinho. <strong>Nunca o logo colorido sobre o marinho</strong> (2,6:1). O colorido (<code>rpinfo_logo.png</code> ou recorte do manual) só aparece em telas claras de "Sobre" e no splash</td>
+<td>SVG ou PNG transparente em 2× a resolução, em versões para fundo claro e escuro</td>
+</tr>
+<tr>
+<td>Tamanho</td>
+<td>Operadora em 1920×1080: altura de 40 px (≈71 px de largura). Em 1366×768: 32 px (≈57 px). SCO paisagem: 48 px. SCO retrato: 56 px. Display do cliente (10,1"): 32 px. <strong>Nunca abaixo de 50 px de largura</strong></td>
+<td>Caixa máxima: operadora 320×64 px; SCO 400×96 px; atração até 40% da largura. Ajuste <em>contain</em> sem distorção</td>
+</tr>
+<tr>
+<td>Rótulo</td>
+<td>"tecnologia" em Raleway 14 px, #D2DBF0, à esquerda do logo (opcional; o logo é obrigatório)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Respiro</td>
+<td>≥ 22% da altura do logo em todos os lados (≈9 px com 40 px de altura)</td>
+<td>≥ 16 px; fundo sempre neutro (branco ou #F4F6FA), nunca sobre a cor de destaque</td>
+</tr>
+<tr>
+<td>Comportamento</td>
+<td>Não clicável na operação; toque longo abre "Sobre/versão" apenas em modo supervisor. Nunca coberto por modais: modais param acima da barra de sistema</td>
+<td>Pode ser substituído por campanha só dentro do slot de mídia, nunca no cabeçalho</td>
+</tr>
+</tbody>
+</table>
+<p>Essa regra dá à RP presença constante e reconhecível, no espírito do "VR SOFTWARE" no rodapé do VR PDV Pro e do "LS Retail" no rodapé do LS Central, sem disputar atenção com o total, como faz o círculo laranja do VR. Também deixa ao varejista o cabeçalho e as telas de vitrine, que é onde a marca dele já domina nos SCOs brasileiros.</p>
+<p><strong>Arquivos de logo disponíveis</strong> em a pasta interna <code>assets_rp/</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Conteúdo</th>
+<th>Uso proposto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rpinfo_lbranca.png</code></td>
+<td>Logo branco completo, PNG 1654×928 com transparência</td>
+<td><strong>Selo da barra de sistema</strong> (arquivo principal)</td>
+</tr>
+<tr>
+<td><code>rpinfo_logo.png</code></td>
+<td>Logo colorido com degradê, PNG 268×159 com transparência</td>
+<td>Telas claras de "Sobre" e splash (resolução baixa: pedir vetor)</td>
+</tr>
+<tr>
+<td><code>rpinfo_logo_colorido_sobre_d2dbf0_render_manual2025_p6.png</code></td>
+<td>Logo colorido oficial 2025 em cores chapadas, 1080×743, sobre #D2DBF0, sem transparência</td>
+<td>Referência de cor e proporção para mockups</td>
+</tr>
+<tr>
+<td><code>rpinfo_logoMenuScroll.svg</code></td>
+<td>Símbolo "rp" vetorial branco, sem "INFO"</td>
+<td>Ícone de app e favicon de alta resolução; não substitui o selo</td>
+</tr>
+<tr>
+<td><code>rpinfo_fb.jpg</code>, <code>rpinfo_favicon.ico</code>, <code>rpinfo_marcaPagina.svg</code></td>
+<td>og:image, favicon 16×16, grafismo decorativo</td>
+<td>Não usar na UI do PDV</td>
+</tr>
+</tbody>
+</table>
+<p>Não há SVG oficial do logo completo colorido no site. Antes do desenvolvimento, é preciso pedir ao marketing da RP o vetor oficial nas versões colorida e branca.</p>
+<h3 id="moldura-base-da-operadora">Moldura-base da operadora</h3>
+<p>A moldura de referência é 16:9 em 1920×1080, escalável até 1366×768 (a resolução recomendada pela Linx para o Empório). Telas 4:3 (1024×768, ainda oferecida no WinThor) recebem uma variante em que o painel direito desce para baixo da cesta.</p>
+<pre><code>┌─────────────────────────────────────────────────────────────────────────────┐
+│ [LOGO VAREJISTA]      CAIXA LIVRE / VENDA / PAGAMENTO     PDV 07·Ana·Rede ok·SEFAZ ok·Impr·Bal │ 8%  Cabeçalho (branco, filete accent 4px)
+├───────────────────────────────────────────────┬─────────────────────────────┤
+│ CESTA (58%)                                   │ ITEM ATUAL (≈38% da altura)   │
+│ nº  descrição            qtd × unit    total  │ ABACAXI PÉROLA KG             │
+│ ...                                            │ 1,568 kg × R$ 4,99/kg = 7,82  │
+│ ▶ última linha destacada                       ├─────────────────────────────┤
+│                                                │ Subtotal  · Economia clube    │
+│                                                │ TOTAL  R$ 50,82  (≥ 64 px)    │ 85% Corpo
+│ [chip Cliente/CPF]  [chip Clube]   Itens: 14   ├─────────────────────────────┤
+│                                                │ [ FINALIZAR  R$ 50,82  F10 ]  │
+│                                                │ ações rápidas (2×3)           │
+├───────────────────────────────────────────────┴───────────────┬─────────────┤
+│ F1 Ajuda F2 Qtde F3 Consulta F4 Cancelar item ... F12 Menu    │ tecnologia rp│ 7%  Barra de sistema (#20295B)
+└───────────────────────────────────────────────────────────────┴─────────────┘
+</code></pre>
+<p>Os tamanhos em 1080p são estes: total ≥ 64 px, preço do item atual ≥ 48 px, nome do item atual 32 px, linhas da cesta com 22–24 px de texto e 56 px de altura, nenhum texto abaixo de 16 px e alvos de toque de 12–15 mm (≈67–83 px num monitor de 15,6"). As cores de estado do cabeçalho seguem o Xstore Classic e o SysPDV: neutro na venda, perigo no cancelamento, roxo-azulado (info) na devolução, âmbar na contingência.</p>
+<h3 id="telas-da-operadora">Telas da operadora</h3>
+<h4 id="o1-login-e-abertura-de-caixa">O1 · Login e abertura de caixa</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Identificar a operadora e, no primeiro login do dia, abrir o caixa com fundo de troco</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Fundo de vitrine em tela cheia (imagem do varejista escurecida, como no login da Linx e na tela de bloqueio da Shopify); card central de 32% da largura e 55% da altura; barra de sistema com selo RP</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Logo do varejista no topo do card (até 240×80 px); campo de matrícula e senha; opção de crachá, biometria ou QR; teclado numérico na tela; no modo abertura, campo "Fundo de troco" com valor esperado; chips PDV nº, data/hora e conexão</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Caixa fechado; aguardando operadora; senha inválida (perigo + texto); caixa bloqueado/pausa; abertura pendente de supervisor; sem conexão (âmbar, venda offline permitida)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Imagem de fundo, logo, mensagem de boas-vindas da equipe</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Card, campos, teclado, cores de estado, selo RP</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o2-caixa-livre">O2 · Caixa livre</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Deixar claro, a vários metros, que o caixa está livre, e pronto para o primeiro bipe sem nenhuma tecla</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Cabeçalho com estado "CAIXA LIVRE" em 40 px; a área da cesta (58%) vira vitrine do varejista (banner, como a coluna do SysPDV, limitado a essa área); painel direito com "Passe o primeiro item" e o campo de entrada focado</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Banner ou carrossel do varejista; avisos operacionais (alerta de sangria, que o RPDV já oferece; notas pendentes de contingência; mensagem do fiscal); atalhos para Consulta de preço, Sangria e Pausa</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Livre; livre com alerta de sangria (âmbar); livre em contingência; pausa (cabeçalho cinza com "CAIXA EM PAUSA")</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Conteúdo do banner (imagem ou vídeo sem áudio)</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Painel direito, campo de entrada, avisos operacionais por cima do banner</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o3-venda-registro-de-itens">O3 · Venda / registro de itens</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Registrar itens na maior velocidade possível (IPM) com conferência visual imediata</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Moldura-base: cesta 58% / painel direito 42% (item atual ≈38% da altura do corpo, totais ≈32%, CTA e ações ≈30%)</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Linha de item: nº, descrição em negrito, código pequeno, qtd × unitário, total; <strong>sublinha de preço por unidade em pesáveis e fracionados</strong>; sublinha de promoção com ícone e valor negativo ("Clube de/por"); chips "+18", "pesado", "sem estoque"; última linha destacada; cancelado tachado em cinza com rótulo "cancelado"; contador de itens; chips de cliente, CPF e clube; CTA "Finalizar R$ xx,xx (F10)" na cor de destaque; ações rápidas 2×3 com tecla rotulada</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Lendo; quantidade multiplicadora ativa ("3 ×" em âmbar no campo); item não encontrado (modal de perigo com opção de digitar ou consultar); preço divergente; item restrito; promoção aplicada (toast verde); cliente identificado (banner no topo da cesta, como no Extenda)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Cor do CTA (via pipeline), ordem das ações rápidas e das teclas F</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Layout, tipografia numérica, cores de status, chips legais</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o4-consulta-de-produto-e-preco">O4 · Consulta de produto e preço</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Achar um item por descrição, código ou marca sem perder a venda em curso</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Painel sobreposto de 70% da largura sobre a cesta; o painel de total continua visível à direita</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Busca incremental (resultado a cada tecla, como na "Next Gen UI" da NCR); resultados com foto opcional, preço, <strong>preço por unidade</strong>, preço clube, estoque e PLU; filtros por categoria; Enter adiciona à venda; Esc volta</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Vazio com dica; carregando; sem resultado; item bloqueado para venda</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada além das fotos de produto vindas do cadastro</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Todo o resto</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o5-pesagem">O5 · Pesagem</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Registrar pesáveis com leitura ao vivo da balança e sem lista de códigos colada no checkout</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>O card do item atual vira o card de balança (peso ao vivo em 48 px, preço/kg, total calculado); painel opcional de galeria FLV (grade 4×3 de fotos com abas por categoria) no lugar da cesta, como no Dorsal da Solidcon</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Indicador de estabilidade; tara; botões de PLU; grade de fotos; reconhecimento por câmera como evolução (1–4 sugestões, como no NCR Picklist Assist)</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Aguardando peso; peso instável (âmbar); peso zero ou negativo; peso acima do limite; balança desconectada (perigo, com digitação manual só com autorização)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Fotos e ordem da galeria FLV por loja</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Card de balança, unidades, mensagens</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o6-cancelamento-e-autorizacao-de-supervisor">O6 · Cancelamento e autorização de supervisor</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Cancelar item ou cupom com rastreabilidade e sem ambiguidade</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td><strong>Cabeçalho inteiro muda para perigo</strong> #B42318 com ícone e "CANCELAMENTO DE ITEM / CUPOM" (padrão SysPDV); a cesta entra em modo seleção; modal de autorização centralizado (40% da largura)</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Seleção do item; motivo em lista (sem texto livre obrigatório de 15 caracteres, como no SysPDV); autorização por senha, crachá, biometria ou <strong>aprovação remota pelo app do fiscal</strong> (padrão Extenda Attendant e NCR Connected Associate); cadeado nos botões que exigem permissão (Xstore)</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Selecionando; aguardando supervisor (contador de tempo); aprovado (toast verde, linha tachada); negado; cancelamento de TEF vinculado</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Lista de motivos e regras de alçada (configuração, não visual)</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Visual completo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o7-identificacao-do-cliente-cpf">O7 · Identificação do cliente / CPF</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Coletar CPF/CNPJ para a nota e, <strong>separadamente</strong>, identificar o cliente no clube, com finalidade clara</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Modal de 50% com duas seções visualmente distintas: "CPF na nota (opcional)" e "Clube / fidelidade"; espelho no display do cliente</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Campo com máscara e validação; captura no pinpad ou no display do cliente (a Linx usa pinpad); leitura do QR do app do clube; texto curto de finalidade e consentimento no clube; CPF exibido mascarado (<strong>*.456.789-</strong>)</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Não informado; válido; inválido; cliente encontrado (nome curto e nível); consentimento pendente</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nome e logo do programa de fidelidade dentro da seção "Clube"</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Separação fiscal × fidelidade, textos LGPD, máscara</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o8-pagamento-selecao-de-formas">O8 · Pagamento (seleção de formas)</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Receber um ou vários pagamentos sem erro de valor</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Esquerda (58%): pilha de valores em numerais grandes, Total → Pago → <strong>Falta pagar</strong> → Troco previsto (herança do Consinco e do GDOOR); direita (42%): formas de pagamento em lista com tecla e ícone, que vira grade de tiles no modo toque (padrão Torus e Xstore 25)</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Dinheiro, Pix, Crédito, Débito, <strong>Vale-alimentação/refeição (método único)</strong>, Crediário/Convênio, Vale-troca; teclado numérico com Enter alto; botões de valor rápido para dinheiro (padrão Xstore: próximas notas redondas); lista de pagamentos já lançados com remover</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Aguardando forma; parcial (Falta pagar em perigo, com texto); quitado (sucesso); forma indisponível em contingência (tile cinza com motivo, já que a CISS admite que cartão e Pix podem falhar offline)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Ordem das formas e teclas</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Pilha de valores, cores, marcas Pix e de bandeiras</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o9-pix-qr">O9 · Pix QR</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Cobrar via Pix dinâmico com confirmação automática e status inequívoco</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Na operadora: card de status (60%) com valor, contagem regressiva e estado, e QR em tamanho médio (o RPDV já mostra QR na tela da operadora). No display do cliente: <strong>QR grande em destaque</strong> com valor e instrução</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Marca Pix com símbolo + logotipo conforme o manual do BCB; nomenclatura "Pix" e "Pix Copia e Cola"; valor; expiração; opção de reenviar ao pinpad; Pix por aproximação na maquininha quando disponível</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Gerando; <strong>aguardando pagamento</strong> (âmbar com animação discreta); pago (sucesso, segue para O11); expirado (gerar novo); cancelado; erro de PSP</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Tudo (marca de terceiro e fluxo financeiro)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o10-tef-cartao">O10 · TEF / cartão</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Conduzir a transação TEF mostrando à operadora só o que é dela</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Duas áreas de mensagem fixas, "Operadora" e "Cliente", seguindo a separação da CliSiTef; ilustração da ação esperada (inserir/aproximar) no display do cliente</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Valor; bandeira e forma; barra de progresso; botão "Cancelar TEF" com confirmação; reimpressão sob supervisor</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Aguardando cartão; digitando senha; processando; aprovado (sucesso + NSU); negado (perigo + motivo legível); timeout; pinpad desconectado</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Tudo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o11-troco-e-finalizacao">O11 · Troco e finalização</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Mostrar o troco de forma impossível de errar e confirmar a emissão fiscal</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td><strong>TROCO R$ xx,xx em verde de sucesso e ≥ 96 px</strong>, ocupando a metade superior do painel (padrão SysPDV e Consinco); abaixo, status da NFC-e e blocos de tributos; rodapé com opções de comprovante</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Chip "NFC-e autorizada" ou "Emitida em contingência"; bloco Lei 12.741 e bloco IBS/CBS informativo separados; imprimir, enviar por WhatsApp/e-mail ou não imprimir; volta automática para O2 em N segundos com contador</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Emitindo; autorizada; contingência; rejeição (perigo com ação)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Mensagem de agradecimento curta</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Troco, blocos fiscais</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o12-sangria-e-suprimento">O12 · Sangria e suprimento</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Retirar ou incluir numerário com conferência por cédula e com supervisor</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Modal de 60%: grade de denominações (cédulas e moedas) com quantidade × valor; total à direita; autorização</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Disparo pelo alerta de sangria (O2); grade por denominação; observação; supervisor; impressão do comprovante</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Sugerida pelo sistema; em contagem; aguardando supervisor; concluída</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Limites e alçadas (configuração)</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Visual</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o13-contingencia-offline">O13 · Contingência offline</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Continuar vendendo com consciência total do estado e dos limites</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td><strong>Faixa âmbar persistente</strong> sob o cabeçalho (6% da altura), com ícone, "CONTINGÊNCIA – vendas sendo emitidas offline", contador de notas pendentes e tempo restante para transmitir; chip SEFAZ âmbar</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Formas indisponíveis desabilitadas com motivo; botão "Ver pendências" (supervisor); retorno automático quando a conexão volta, com toast verde</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Online; contingência; limite próximo (perigo); transmissão em andamento</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Tudo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o14-fechamento-de-caixa">O14 · Fechamento de caixa</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Fechar por operadora com contagem e apuração de sobras e faltas (função que o RPDV já tem)</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Tela cheia em duas colunas: contagem por forma de pagamento (esquerda, 55%) e resumo (direita): esperado × informado × diferença</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Contagem às cegas opcional (o valor esperado só aparece depois de informado, se configurado); diferenças em sucesso ou perigo com sinal e texto; impressão; envio à retaguarda</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Em contagem; com diferença; aguardando supervisor; fechado</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Política de contagem às cegas (configuração)</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Visual</td>
+</tr>
+</tbody>
+</table>
+<h4 id="o15-tela-do-cliente-segundo-monitor">O15 · Tela do cliente (segundo monitor)</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Transparência de preço para o cliente e canal de interação (Pix, TEF, CPF) e de mídia</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Referência de 10,1" em 1280×800 (formato do VynaPOS da DN). Cabeçalho com logo do varejista (15%); último item com preço e <strong>preço por kg/L</strong> (25%); mini-lista com os 5 últimos itens (30%); TOTAL (20%); barra de sistema com selo RP (10%)</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Em pagamento, vira tela de Pix (QR grande), TEF (mensagem do cliente com ilustração) ou CPF (teclado); quando o caixa está livre, vira slot de mídia (vídeo ou ofertas, como no display do Xstore); tributos aproximados na finalização</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Livre/mídia; venda; pagamento; Pix aguardando ou pago; obrigado</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Logo, mídia, cor de destaque nos títulos</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Valores, Pix, mensagens TEF, selo RP</td>
+</tr>
+</tbody>
+</table>
+<h3 id="moldura-base-do-self-checkout">Moldura-base do self-checkout</h3>
+<p>A moldura de referência é paisagem 1920×1080 (os SCOs de 15" do Assaí, do Atacadão e da Elgin), com variante retrato 1080×1920 (os de 21–24" da Renner e do Mateus). Todo elemento interativo crítico fica <strong>na metade inferior da tela</strong>, para respeitar a faixa de 0,80 a 1,20 m da NBR 15250 e o alcance de 38 a 122 cm da EN 301 549 (<a href="https://axesslab.com/?p=4505">Axess Lab</a>). Os alvos principais têm <strong>20 mm ou mais</strong>: cerca de 111 px a 15,6" e 81 px a 21,5" em 1080p (cálculo próprio).</p>
+<pre><code>┌──────────────────────────────────────────────────────────────────┐
+│ [LOGO VAREJISTA]          Seus itens        ① Itens ② Pagar ③ Pronto │ 10% Cabeçalho
+├──────────────────────────────────────────┬───────────────────────┤
+│ ÚLTIMO ITEM  [foto]  LEITE INTEGRAL 1L   │ [Item sem código /     │
+│              R$ 5,49        (destaque)    │  Hortifrúti]           │
+│──────────────────────────────────────────│ [Consultar preço]      │
+│ lista de itens (− 1 +, remover c/ ajuda) │ [Usei minha sacola]    │ 78% Corpo
+│ ...                                       ├───────────────────────┤
+│                                           │ TOTAL  R$ 87,40        │
+│ Você economizou R$ 6,20                   │ [   PAGAR  R$ 87,40  ] │
+├───────────────────────────────────────────┴───────────────────────┤
+│ [? CHAMAR ATENDENTE] [Acessib.][A+][Áudio] PT|EN|ES  Caixa 19  tecnologia rp │ 12% Barra de sistema (#20295B)
+└──────────────────────────────────────────────────────────────────┘
+</code></pre>
+<p>Na variante retrato, os blocos são empilhados assim: cabeçalho 8%, último item 18%, lista 34%, ações 10%, total e Pagar 18%, barra de sistema 12%. O botão <strong>"Chamar atendente"</strong> fica sempre no canto inferior esquerdo da barra de sistema, com contorno âmbar (a ajuda amarela da Toshiba) e no mínimo 20 mm de altura. A barra também traz os acessos de acessibilidade: alto contraste, fonte grande, áudio com fone e o modo "baixo alcance", que comprime a UI na metade inferior para usuários de cadeira de rodas. Esse modo atende ao problema de câmera e altura relatado pela Yoti com clientes de até 1,5 m (<a href="https://cdn.aws.yoti.com/wp-content/uploads/2023/11/AE_Retail_Report_V10.pdf">Yoti</a>).</p>
+<h3 id="telas-do-self-checkout">Telas do self-checkout</h3>
+<h4 id="s1-descanso-atracao">S1 · Descanso / atração</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Atrair e explicar em 3 segundos o que fazer, o que é aceito e onde pedir ajuda</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td><strong>Duas camadas</strong> (modelo Lidl): mídia do varejista em até 60% da área (topo); <strong>faixa fixa de orientação</strong> em 28% (metade inferior) com CTA "Toque para começar" ou "Passe o primeiro item", botão secundário "Usei minha sacola" e chips de restrição ("Até 20 itens", "Cartão, Pix e VA/VR", "Não aceita dinheiro"); barra de sistema com Ajuda, acessibilidade, idioma e selo RP</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Logo grande do varejista; ilustração ou pictogramas dos 3 passos (substituindo a testeira física); número do caixa em destaque (padrão Assaí)</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Disponível; disponível com mensagem promocional; contingência (Pix ou cartão indisponível, mostrado nos chips)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Mídia (imagem ou vídeo), logo, texto de boas-vindas, restrições (texto e limites), fonte de display no título</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Faixa de orientação, posição do CTA, Ajuda, acessibilidade, selo RP</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s2-inicio-identificacao">S2 · Início / identificação</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Oferecer CPF na nota e clube de forma opcional, sem atrasar quem quer só comprar</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Duas escolhas grandes lado a lado (50/50 na metade inferior): "CPF na nota" e "Sou do clube (QR do app ou CPF)"; botão "Continuar sem identificar" com o mesmo peso visual</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Teclado numérico grande; leitura de QR do app; texto curto de finalidade e consentimento no clube; CPF mascarado; este passo pode vir só antes do pagamento, por configuração</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Não identificado; CPF válido ou inválido; cliente do clube reconhecido ("Olá, Maria", com benefícios)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nome, logo e cor do clube; ofertas pós-identificação</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Separação fiscal × fidelidade, textos LGPD, botão de pular</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s3-registro-escaneamento">S3 · Registro (escaneamento)</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Bipar com confiança: ver o último item, o total corrente e ações sempre no mesmo lugar</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Moldura-base: conteúdo 64% (último item com foto no topo, cerca de 22% da altura, depois a lista); trilho direito 36% (ações fixas em cima, total e "Pagar" em baixo)</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Estado vazio ilustrado ("Passe o código de barras do primeiro produto", padrão TOTVS); último item com foto, nome e preço grande (Tesco); preço por kg/L; economia acumulada; <strong>passo "Quantas unidades?"</strong> para multiembalagem (dor do fardo no Assaí); remover item pede atendente conforme política</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Pronto; item adicionado (toast verde); item não encontrado; item restrito (chip +18 e aviso, compra segue até o pagamento); aguardando sacola ou balança</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Cor de destaque no bloco de total e no "Pagar"; ofertas contextuais em faixa discreta (até 10% da altura)</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Posições, total, ações fixas, Ajuda</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s4-hortifruti-item-sem-codigo">S4 · Hortifrúti / item sem código</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Trocar uma tarefa de busca por uma de reconhecimento</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Peso ao vivo no topo (12%); abas de categoria (10%); grade 4×3 de <strong>fotos reais</strong> com nome e preço/kg (60%); rodapé com busca por texto e PLU (teclado) e "Voltar"</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Fotos do cadastro (padrão Lidl e Toshiba); busca incremental; teclado alfanumérico grande; evolução para câmera com 1–4 sugestões de alta confiança; confirmação com preço calculado</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Coloque o item na balança; peso instável; sugestão por câmera; nenhum resultado (chamar atendente); confirmado</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Fotos, categorias e destaques da estação</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Grade, tamanhos, fluxo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s5-pagamento">S5 · Pagamento</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Escolher a forma em um toque, com o total sempre visível</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Total no topo (20%); tiles grandes de 2×2 ou 3×2 na metade inferior: Pix, Crédito, Débito, Vale-alimentação/refeição, Aproximação; "Voltar aos itens"</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Ícones com rótulo; lembrete "CPF na nota?" se ainda não informado; ilustração do pinpad</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Escolhendo; forma indisponível (com motivo); pagamento parcial (falta pagar)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Ordem dos tiles e formas aceitas</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Marcas de terceiros e layout</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s6-pix">S6 · Pix</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Pagar com o celular sem dúvida sobre o estado</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>QR grande centralizado na metade superior; valor e contagem regressiva ao lado; instruções com 3 pictogramas (abrir o app, escolher Pix, ler o QR); "Cancelar" e "Chamar atendente" embaixo</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Marca Pix oficial; texto "Pix"; estado "Aguardando pagamento"; nos terminais com NFC, opção de Pix por aproximação (só Android em out/2026)</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Aguardando; pago (sucesso, segue para S9); expirado; cancelado; erro</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Tudo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s7-ajuda-chamar-atendente">S7 · Ajuda / chamar atendente</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Pedir ajuda sem constrangimento e sem perder a compra</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Painel lateral de 40% sobre a tela atual, com a compra ainda visível; motivos rápidos em botões grandes</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Motivos ("Item sem código", "Problema no pagamento", "Dúvida", "Acessibilidade"); confirmação "Um atendente está a caminho" com indicador de progresso; sinalizador luminoso do terminal sincronizado; notificação no app do fiscal</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Solicitado; atendente a caminho; atendente no local (modo atendente); cancelado pelo cliente</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada além do texto opcional de boas-vindas da equipe</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Tudo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s8-intervencao-idade-peso-inesperado-item-nao-escaneado">S8 · Intervenção (idade, peso inesperado, item não escaneado)</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Resolver exceções corrigindo, não acusando, e cumprir o ECA</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Modal central de 60% com ilustração da ação esperada, texto curto e progresso; modo atendente sobreposto, liberado por crachá, PIN ou QR do app do fiscal</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td><strong>Idade</strong>: "Este produto exige verificação de idade. Um atendente vai liberar." A compra continua, mas o pagamento fica bloqueado até a liberação. Estimativa facial (padrão DN e Yoti) só após análise jurídica de LGPD e ECA. <strong>Peso</strong>: "Coloque o último item na área de sacolas", sem vídeo do cliente. <strong>Não escaneado</strong>: "Parece que um item não foi registrado. Deseja passá-lo agora?"</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Aguardando atendente; corrigido pelo cliente; liberado; recusado (item removido)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Nada</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Textos, tom, fluxo</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s9-finalizacao-comprovante">S9 · Finalização / comprovante</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Confirmar, entregar comprovante e lembrar sacolas, com retorno automático</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>"Obrigado!" com logo do varejista (40% superior); bloco de ações do comprovante (imprimir, QR da NFC-e para o celular, WhatsApp ou e-mail) e lembrete "Retire suas sacolas e o cupom" (padrão SysPDV); slot de oferta pós-pagamento (até 25%); contador de retorno</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Status NFC-e; tributos aproximados e IBS/CBS informativo; ilustração de sacola</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Emitindo; emitida; contingência; impressora sem papel (âmbar + chamar atendente)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Mensagem, imagem de agradecimento (por exemplo, fotos de hortifrúti como no Lidl), oferta pós-pagamento</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Blocos fiscais, lembrete, selo RP</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s10-fora-de-servico">S10 · Fora de serviço</h4>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Especificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo</td>
+<td>Redirecionar o cliente sem frustração</td>
+</tr>
+<tr>
+<td>Zonas</td>
+<td>Mensagem central grande "Este caixa está fechado" com seta e "Use o caixa 21 ou o atendimento ao lado"; barra de sistema mantida</td>
+</tr>
+<tr>
+<td>Componentes</td>
+<td>Ícone, motivo opcional (manutenção, sem papel, sem conexão), sinalizador em vermelho</td>
+</tr>
+<tr>
+<td>Estados</td>
+<td>Fechado pela loja; manutenção; erro técnico (código para o suporte, visível só no modo atendente)</td>
+</tr>
+<tr>
+<td>Cliente customiza</td>
+<td>Logo e texto do redirecionamento</td>
+</tr>
+<tr>
+<td>Travado</td>
+<td>Layout, selo RP</td>
+</tr>
+</tbody>
+</table>
+<h3 id="revisao-de-23122026-decisoes-do-cliente">Revisão de 23/12/2026 — decisões do cliente</h3>
+<p>A RP Info revisou a galeria de mockups (<code>Telas padrao PDV RP/index.html</code>) e tomou as decisões abaixo. Elas prevalecem sobre a especificação anterior desta seção onde houver conflito.</p>
+<ul>
+<li><strong>O1 (abertura de caixa) aprovada.</strong> A linguagem dela passa a ser a referência visual da operadora: fundo calmo, cartões brancos arredondados com sombra suave, marca do varejista presente e barra marinho de teclas F com o selo RP.</li>
+<li><strong>O2–O15 refeitas nesse modelo.</strong> O2 repete a composição da O1: vitrine em tela cheia e cartão central "Caixa livre — passe o primeiro item", com avisos como faixa discreta dentro do cartão. O3 tem barra superior fina (logo, pílula de estado, operadora e hora), faixa "Último item" em largura total sobre a cor do varejista a cerca de 8%, lista limpa (64%) com o campo de código no pé e cartão de TOTAL marinho (36%) com um único botão "Finalizar F10". Não há grade de funções duplicada: as funções ficam só nas teclas F. Consulta, pesagem, cancelamento, CPF, sangria, contingência, fechamento, Pix, TEF e troco viram cartões centrais sobre a tela esmaecida, com teclado numérico ao lado quando há digitação.</li>
+<li><strong>Itens técnicos sem destaque.</strong> Rede, SEFAZ, impressora, balança e TEF viram uma bandeja de ícones pequenos e monocromáticos, sem texto, no rodapé marinho, à esquerda do selo RP. Ficam cinza quando ok e âmbar ou vermelho (com ponto) só em alerta; o detalhe vai no tooltip. Isso substitui os chips de status do cabeçalho propostos antes.</li>
+<li><strong>Número do PDV ou do caixa escondido.</strong> Aparece só como texto minúsculo e cinza junto da bandeja (com a versão) ou em Menu F12 &gt; "Informações técnicas", nunca em chip ou destaque. No self-checkout, o "Caixa 19" grande da tela de atração foi removido.</li>
+<li><strong>Sem recursos de acessibilidade configurável nem idiomas.</strong> A RP não terá alto contraste, fonte ampliada, áudio, modo baixo alcance nem seletor PT/EN/ES. Os botões saem de todas as telas do self-checkout; o rodapé fica com "Chamar atendente" (sempre visível), uma frase de orientação e o selo RP. Isso altera o que esta seção propunha com base na NBR 15250. Continuam valendo a regra de "cor nunca sozinha", os alvos grandes e o atendimento assistido via "Chamar atendente".</li>
+</ul>
+<h2 id="lacunas-e-proximos-passos">Lacunas e próximos passos</h2>
+<p>A primeira lacuna é a mais constrangedora: <strong>não há imagem pública da tela de operação do RPDV</strong>. A comparação da RP com os concorrentes, portanto, ainda não foi feita. O passo mais barato é pedir screenshots internos do RPDV e do WRPDV, cobrindo caixa livre, venda, pagamento, Pix, contingência e SCO, e pontuá-los com os mesmos critérios das tabelas. Em seguida vem a <strong>captura presencial</strong> em Assaí, Atacadão, Carrefour, GPA e Mateus, seguindo um roteiro fixo de fotos: atração, escaneamento, item sem código, Pix, CPF, recibo e chamada de atendente. Essas são exatamente as telas brasileiras de SCO que não apareceram em nenhum quadro. Em paralelo, instalar <code>yt-dlp</code> e extrair quadros a cada 2 s dos vídeos já mapeados (<code>esMb8YJ-3AI</code>, <code>CKn_I093GJk</code>, <code>qqk-bROac-w</code>, <code>WyAgmXIDLms</code>, <code>3gq-PqBVizI</code>, <code>0EMMf1W-7nk</code>, além dos de Zanthus, Consinco e Linx Empório) cobriria a maioria dos fluxos de pagamento ainda não vistos.</p>
+<p>Outras pendências são normativas e técnicas. Faltam o tamanho mínimo do QR Pix na tela e a expiração padrão do QR dinâmico, que não foram extraídos do Manual de Padrões do BCB. Falta a versão final do bloco IBS/CBS no DANFE NFC-e, que em dezembro de 2026 ainda era proposta. Também não foram obtidos os valores da NBR 9050 para comandos e controles nem o Anexo I da NR-17 (trabalho em checkout), relevante para fadiga da operadora. Falta o vetor oficial do logo RP completo, colorido e branco. Falta ainda confirmar a licença de Helvetica Neue e os algarismos tabulares de Raleway no Linux. Os contrastes deste relatório foram calculados pela fórmula WCAG, mas precisam ser revalidados com ferramenta e, sobretudo, em monitor real sob a iluminação da loja. Por fim, a proposta precisa de <strong>teste com operadoras e clientes reais</strong>, medindo itens por minuto, erros de valor e tempo até a primeira ação no SCO, e de uma métrica de intervenções por transação que separe as evitáveis das inevitáveis. Não existe benchmark público confiável para esse número.</p>
+<h2 id="conclusao">Conclusão</h2>
+<p>O benchmark muda a pergunta que a RP precisa responder. A disputa visual no checkout brasileiro não está na estética, onde o VR já saiu na frente. Está em <strong>quem consegue entregar ao varejista uma tela com a cara dele sem abrir mão da legibilidade e da conformidade</strong>. Os grandes fornecedores mostram que o varejista quer isso: o Bistek pintou o Zanthus inteiro, o Baita pôs campanha atrás do pagamento do Consinco e o WinThor documenta gradiente e logo. Mas eles oferecem essa personalização de forma crua e sem limites, a ponto de a marca do varejista competir com o troco. Um sistema de tokens com acento validado automaticamente, cores de status travadas e um selo RP fixo transforma essa demanda difusa em produto. É também a forma mais honesta de manter a RP visível: presente em todas as telas, sem nunca ocupar o espaço do total.</p>
+<p>No self-checkout, a oportunidade é ainda mais clara, porque a régua brasileira está baixa. Nenhuma tela vista no país mostra ajuda persistente, idioma ou acessibilidade, e as regras ainda vivem em adesivos. Copiar a disciplina do Lidl e da Tesco (faixa fixa de orientação, trilho de ações, total com "Pagar", hortifrúti por foto) já colocaria a RP acima de todos os SCOs brasileiros observados. A verificação de idade e a divergência de peso, que concentram tanto as intervenções quanto as reclamações, são o lugar certo para diferenciar pelo tom: corrigir em vez de acusar. Ainda assim, a recomendação de fundo é empírica. Antes de desenhar a primeira tela em alta fidelidade, a RP deve fotografar o próprio RPDV e as lojas concorrentes. Sem isso, este benchmark compara a RP com todos, menos consigo mesma.</p></main></body></html>
